@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -96,7 +96,8 @@ namespace s3d
 		const int32 imageHeight	= maxHeight.value_or_eval([&] { return static_cast<int32>(std::ceil(m_document->height())); });
 		const uint32 color = Color{ background.a, background.b, background.g, background.r }.asUint32();
 
-		const lunasvg::Bitmap bitmap = m_document->renderToBitmap(imageWidth, imageHeight, color);
+		lunasvg::Bitmap bitmap = m_document->renderToBitmap(imageWidth, imageHeight, color);
+		bitmap.convert(0, 1, 2, 3, true);
 
 		Image image{ bitmap.width(), bitmap.height() };
 		assert(image.size_bytes() == (bitmap.stride() * bitmap.height()));

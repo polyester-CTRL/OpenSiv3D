@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -274,6 +274,12 @@ namespace s3d
 		/// @return 指定した位置のピクセルの参照
 		[[nodiscard]]
 		const Color& operator [](Point pos) const;
+
+		[[nodiscard]]
+		bool inBounds(int64 y, int64 x) const noexcept;
+
+		[[nodiscard]]
+		bool inBounds(Point pos) const noexcept;
 
 		/// @brief 画像データの先頭のポインタを返します。
 		/// @return 画像データの先頭のポインタ

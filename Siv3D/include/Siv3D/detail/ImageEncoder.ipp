@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -13,12 +13,12 @@
 
 namespace s3d
 {
-	namespace ImageDecoder
+	namespace ImageEncoder
 	{
-		template <class ImageDecoder>
+		template <class ImageEncoder>
 		bool Add()
 		{
-			return Add(std::make_unique<ImageDecoder>());
+			return Add(std::make_unique<ImageEncoder>());
 		}
 	}
 }

@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -27,7 +27,7 @@ namespace s3d
 
 		static double ParseDouble(StringView s)
 		{
-			while (IsSpace(s.front()))
+			while ((not s.isEmpty()) && IsSpace(s.front()))
 			{
 				s.remove_prefix(1);
 			}
@@ -46,7 +46,7 @@ namespace s3d
 		template <class FloatType>
 		static Optional<FloatType> ParseFloatingPointOpt(StringView s) noexcept
 		{
-			while (IsSpace(s.front()))
+			while ((not s.isEmpty()) && IsSpace(s.front()))
 			{
 				s.remove_prefix(1);
 			}

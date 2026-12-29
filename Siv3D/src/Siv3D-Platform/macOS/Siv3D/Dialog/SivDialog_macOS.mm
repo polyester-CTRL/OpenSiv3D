@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -50,6 +50,24 @@ namespace s3d
 			NSString* defaultPathStr = [NSString stringWithUTF8String: defaultPath.toUTF8().c_str()];
 			NSURL* url = [NSURL fileURLWithPath:defaultPathStr isDirectory:YES];
 			[dialog setDirectoryURL:url];
+			
+			return true;
+		}
+	
+		static bool SetDefaultPath(NSSavePanel* dialog, const FilePathView defaultPath, const StringView defaultFileName)
+		{
+			if (defaultPath)
+			{
+				NSString* defaultPathStr = [NSString stringWithUTF8String: defaultPath.toUTF8().c_str()];
+				NSURL* url = [NSURL fileURLWithPath:defaultPathStr isDirectory:YES];
+				[dialog setDirectoryURL:url];
+			}
+			
+			if (defaultFileName)
+			{
+				NSString* defaultFileNameStr = [NSString stringWithUTF8String: defaultFileName.toUTF8().c_str()];
+				[dialog setNameFieldStringValue:defaultFileNameStr];
+			}
 			
 			return true;
 		}
@@ -155,7 +173,7 @@ namespace s3d
 			}
 		}
 		
-		Optional<FilePath> SaveFile(const Array<FileFilter>& filters, const FilePathView defaultPath, const StringView)
+		Optional<FilePath> SaveFile(const Array<FileFilter>& filters, const FilePathView defaultPath, const StringView, const StringView defaultFileName)
 		{
 			@autoreleasepool
 			{
@@ -177,7 +195,7 @@ namespace s3d
 					[dialog setAllowedFileTypes:result];
 				}
 				
-				if (!detail::SetDefaultPath(dialog, defaultPath))
+				if (!detail::SetDefaultPath(dialog, defaultPath, defaultFileName))
 				{
 					return none;
 				}

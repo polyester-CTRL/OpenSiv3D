@@ -8,20 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		2C0475DC266CDF4100936095 /* libcurl.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 2C0475DB266CDF4100936095 /* libcurl.tbd */; };
-		2C0A4D622566A855002A4B5E /* plutovg.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C0A4D532566A855002A4B5E /* plutovg.h */; };
-		2C0A4D632566A855002A4B5E /* sw_ft_stroker.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D542566A855002A4B5E /* sw_ft_stroker.c */; };
-		2C0A4D642566A855002A4B5E /* sw_ft_math.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C0A4D552566A855002A4B5E /* sw_ft_math.h */; };
-		2C0A4D652566A855002A4B5E /* plutovg-paint.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D562566A855002A4B5E /* plutovg-paint.c */; };
-		2C0A4D662566A855002A4B5E /* sw_ft_types.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C0A4D572566A855002A4B5E /* sw_ft_types.h */; };
-		2C0A4D672566A855002A4B5E /* sw_ft_raster.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D582566A855002A4B5E /* sw_ft_raster.c */; };
-		2C0A4D682566A855002A4B5E /* plutovg-geometry.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D5A2566A855002A4B5E /* plutovg-geometry.c */; };
-		2C0A4D692566A855002A4B5E /* sw_ft_stroker.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C0A4D5B2566A855002A4B5E /* sw_ft_stroker.h */; };
-		2C0A4D6A2566A855002A4B5E /* plutovg-blend.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D5C2566A855002A4B5E /* plutovg-blend.c */; };
-		2C0A4D6B2566A855002A4B5E /* plutovg.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D5D2566A855002A4B5E /* plutovg.c */; };
-		2C0A4D6C2566A855002A4B5E /* plutovg-private.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C0A4D5E2566A855002A4B5E /* plutovg-private.h */; };
-		2C0A4D6D2566A855002A4B5E /* plutovg-rle.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D5F2566A855002A4B5E /* plutovg-rle.c */; };
-		2C0A4D6E2566A855002A4B5E /* sw_ft_raster.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C0A4D602566A855002A4B5E /* sw_ft_raster.h */; };
-		2C0A4D6F2566A855002A4B5E /* sw_ft_math.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D612566A855002A4B5E /* sw_ft_math.c */; };
 		2C0A4D86256A1C6C002A4B5E /* example in Resources */ = {isa = PBXBuildFile; fileRef = 2C0A4D85256A1C6C002A4B5E /* example */; };
 		2C0A4DA1256A21E6002A4B5E /* sprite.metal in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A4D9C256A21E6002A4B5E /* sprite.metal */; };
 		2C0A98D12A7BB93800402926 /* SivNinePatch.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C0A98CE2A7BB93800402926 /* SivNinePatch.cpp */; };
@@ -67,68 +53,63 @@
 		2C13C8D125B8FA9D0054B968 /* DetourAlloc.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C8B325B8FA9D0054B968 /* DetourAlloc.cpp */; };
 		2C13C8EC25B95ABA0054B968 /* DirectoryWatcherDetail.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C8EA25B95ABA0054B968 /* DirectoryWatcherDetail.hpp */; };
 		2C13C8ED25B95ABA0054B968 /* DirectoryWatcherDetail.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C8EB25B95ABA0054B968 /* DirectoryWatcherDetail.cpp */; };
-		2C13C99C25BD29FC0054B968 /* lauxlib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C95F25BD29FC0054B968 /* lauxlib.c */; };
-		2C13C99D25BD29FC0054B968 /* lmem.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96025BD29FC0054B968 /* lmem.h */; };
-		2C13C99E25BD29FC0054B968 /* llimits.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96125BD29FC0054B968 /* llimits.h */; };
-		2C13C99F25BD29FC0054B968 /* luaconf.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96225BD29FC0054B968 /* luaconf.h */; };
-		2C13C9A025BD29FC0054B968 /* lzio.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96325BD29FC0054B968 /* lzio.h */; };
-		2C13C9A125BD29FC0054B968 /* lgc.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96425BD29FC0054B968 /* lgc.h */; };
-		2C13C9A225BD29FC0054B968 /* liolib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96525BD29FC0054B968 /* liolib.c */; };
-		2C13C9A325BD29FC0054B968 /* lopcodes.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96625BD29FC0054B968 /* lopcodes.c */; };
-		2C13C9A425BD29FC0054B968 /* lstate.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96725BD29FC0054B968 /* lstate.c */; };
-		2C13C9A525BD29FC0054B968 /* lua.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96825BD29FC0054B968 /* lua.hpp */; };
-		2C13C9A625BD29FC0054B968 /* lobject.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96925BD29FC0054B968 /* lobject.c */; };
-		2C13C9A725BD29FC0054B968 /* lualib.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96A25BD29FC0054B968 /* lualib.h */; };
-		2C13C9A825BD29FC0054B968 /* lmathlib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96B25BD29FC0054B968 /* lmathlib.c */; };
-		2C13C9A925BD29FC0054B968 /* lopnames.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C96C25BD29FC0054B968 /* lopnames.h */; };
-		2C13C9AA25BD29FC0054B968 /* loadlib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96D25BD29FC0054B968 /* loadlib.c */; };
-		2C13C9AB25BD29FC0054B968 /* lvm.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96E25BD29FC0054B968 /* lvm.c */; };
-		2C13C9AC25BD29FC0054B968 /* lfunc.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C96F25BD29FC0054B968 /* lfunc.c */; };
-		2C13C9AD25BD29FC0054B968 /* lstrlib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97025BD29FC0054B968 /* lstrlib.c */; };
-		2C13C9AE25BD29FC0054B968 /* lua.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97125BD29FC0054B968 /* lua.c */; };
-		2C13C9AF25BD29FC0054B968 /* ldebug.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97225BD29FC0054B968 /* ldebug.h */; };
-		2C13C9B025BD29FC0054B968 /* linit.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97325BD29FC0054B968 /* linit.c */; };
-		2C13C9B125BD29FC0054B968 /* lcode.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97425BD29FC0054B968 /* lcode.h */; };
-		2C13C9B225BD29FC0054B968 /* lapi.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97525BD29FC0054B968 /* lapi.h */; };
-		2C13C9B325BD29FC0054B968 /* lstring.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97625BD29FC0054B968 /* lstring.c */; };
-		2C13C9B425BD29FC0054B968 /* ldo.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97725BD29FC0054B968 /* ldo.h */; };
-		2C13C9B525BD29FC0054B968 /* lundump.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97825BD29FC0054B968 /* lundump.c */; };
-		2C13C9B625BD29FC0054B968 /* lctype.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97925BD29FC0054B968 /* lctype.c */; };
-		2C13C9B725BD29FC0054B968 /* ljumptab.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97A25BD29FC0054B968 /* ljumptab.h */; };
-		2C13C9B825BD29FC0054B968 /* llex.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97B25BD29FC0054B968 /* llex.h */; };
-		2C13C9B925BD29FC0054B968 /* ltm.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97C25BD29FC0054B968 /* ltm.h */; };
-		2C13C9BA25BD29FC0054B968 /* ltable.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97D25BD29FC0054B968 /* ltable.c */; };
-		2C13C9BB25BD29FC0054B968 /* lparser.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C97E25BD29FC0054B968 /* lparser.h */; };
-		2C13C9BC25BD29FC0054B968 /* ldump.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C97F25BD29FC0054B968 /* ldump.c */; };
-		2C13C9BD25BD29FC0054B968 /* lobject.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C98025BD29FC0054B968 /* lobject.h */; };
-		2C13C9BE25BD29FC0054B968 /* lstate.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C98125BD29FC0054B968 /* lstate.h */; };
-		2C13C9BF25BD29FC0054B968 /* lopcodes.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C98225BD29FC0054B968 /* lopcodes.h */; };
-		2C13C9C025BD29FC0054B968 /* loslib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98325BD29FC0054B968 /* loslib.c */; };
-		2C13C9C125BD29FC0054B968 /* lgc.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98425BD29FC0054B968 /* lgc.c */; };
-		2C13C9C225BD29FC0054B968 /* lzio.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98525BD29FC0054B968 /* lzio.c */; };
-		2C13C9C325BD29FC0054B968 /* ldblib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98625BD29FC0054B968 /* ldblib.c */; };
-		2C13C9C425BD29FC0054B968 /* lutf8lib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98725BD29FC0054B968 /* lutf8lib.c */; };
-		2C13C9C525BD29FC0054B968 /* lmem.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98825BD29FC0054B968 /* lmem.c */; };
-		2C13C9C625BD29FC0054B968 /* lauxlib.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C98925BD29FC0054B968 /* lauxlib.h */; };
-		2C13C9C725BD29FC0054B968 /* lvm.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C98A25BD29FC0054B968 /* lvm.h */; };
-		2C13C9C825BD29FC0054B968 /* lcorolib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98B25BD29FC0054B968 /* lcorolib.c */; };
-		2C13C9C925BD29FC0054B968 /* lstring.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C98C25BD29FC0054B968 /* lstring.h */; };
-		2C13C9CA25BD29FC0054B968 /* lcode.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98D25BD29FC0054B968 /* lcode.c */; };
-		2C13C9CB25BD29FC0054B968 /* ltablib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98E25BD29FC0054B968 /* ltablib.c */; };
-		2C13C9CC25BD29FC0054B968 /* lapi.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C98F25BD29FC0054B968 /* lapi.c */; };
-		2C13C9CD25BD29FC0054B968 /* lbaselib.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C99025BD29FC0054B968 /* lbaselib.c */; };
-		2C13C9CE25BD29FC0054B968 /* lua.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C99125BD29FC0054B968 /* lua.h */; };
-		2C13C9CF25BD29FC0054B968 /* ldebug.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C99225BD29FC0054B968 /* ldebug.c */; };
-		2C13C9D025BD29FC0054B968 /* lfunc.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C99325BD29FC0054B968 /* lfunc.h */; };
-		2C13C9D125BD29FC0054B968 /* lprefix.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C99425BD29FC0054B968 /* lprefix.h */; };
-		2C13C9D225BD29FC0054B968 /* lparser.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C99525BD29FC0054B968 /* lparser.c */; };
-		2C13C9D325BD29FC0054B968 /* llex.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C99625BD29FC0054B968 /* llex.c */; };
-		2C13C9D425BD29FC0054B968 /* ltable.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C99725BD29FC0054B968 /* ltable.h */; };
-		2C13C9D525BD29FC0054B968 /* ltm.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C99825BD29FC0054B968 /* ltm.c */; };
-		2C13C9D625BD29FC0054B968 /* lctype.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C99925BD29FC0054B968 /* lctype.h */; };
-		2C13C9D725BD29FC0054B968 /* ldo.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C13C99A25BD29FC0054B968 /* ldo.c */; };
-		2C13C9D825BD29FC0054B968 /* lundump.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C13C99B25BD29FC0054B968 /* lundump.h */; };
 		2C1778C31CE0D62A00BB8AD0 /* Main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CA7F74E1CA7F43D00495647 /* Main.cpp */; };
+		2C18242C2C3117350029D770 /* plutovg.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18241C2C3117340029D770 /* plutovg.h */; };
+		2C18242D2C3117350029D770 /* plutovg-ft-raster.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C18241D2C3117340029D770 /* plutovg-ft-raster.c */; };
+		2C18242E2C3117350029D770 /* plutovg-ft-math.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18241E2C3117340029D770 /* plutovg-ft-math.h */; };
+		2C18242F2C3117350029D770 /* plutovg-dash.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C18241F2C3117340029D770 /* plutovg-dash.c */; };
+		2C1824302C3117350029D770 /* plutovg-paint.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824202C3117340029D770 /* plutovg-paint.c */; };
+		2C1824312C3117350029D770 /* plutovg-ft-types.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824222C3117340029D770 /* plutovg-ft-types.h */; };
+		2C1824322C3117350029D770 /* plutovg-ft-stroker.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824232C3117340029D770 /* plutovg-ft-stroker.c */; };
+		2C1824332C3117350029D770 /* plutovg-geometry.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824242C3117340029D770 /* plutovg-geometry.c */; };
+		2C1824342C3117350029D770 /* plutovg-blend.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824252C3117340029D770 /* plutovg-blend.c */; };
+		2C1824352C3117350029D770 /* plutovg-ft-raster.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824262C3117340029D770 /* plutovg-ft-raster.h */; };
+		2C1824362C3117350029D770 /* plutovg-ft-math.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824272C3117340029D770 /* plutovg-ft-math.c */; };
+		2C1824372C3117350029D770 /* plutovg.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824282C3117340029D770 /* plutovg.c */; };
+		2C1824382C3117350029D770 /* plutovg-private.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824292C3117340029D770 /* plutovg-private.h */; };
+		2C1824392C3117350029D770 /* plutovg-rle.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C18242A2C3117340029D770 /* plutovg-rle.c */; };
+		2C18243A2C3117350029D770 /* plutovg-ft-stroker.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18242B2C3117340029D770 /* plutovg-ft-stroker.h */; };
+		2C1824652C3117410029D770 /* paintelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18243C2C3117410029D770 /* paintelement.h */; };
+		2C1824662C3117410029D770 /* symbolelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18243D2C3117410029D770 /* symbolelement.h */; };
+		2C1824672C3117410029D770 /* svgelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C18243E2C3117410029D770 /* svgelement.cpp */; };
+		2C1824682C3117410029D770 /* symbolelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C18243F2C3117410029D770 /* symbolelement.cpp */; };
+		2C1824692C3117410029D770 /* defselement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824402C3117410029D770 /* defselement.cpp */; };
+		2C18246A2C3117410029D770 /* geometryelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824412C3117410029D770 /* geometryelement.h */; };
+		2C18246B2C3117410029D770 /* styleelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824422C3117410029D770 /* styleelement.h */; };
+		2C18246C2C3117410029D770 /* maskelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824432C3117410029D770 /* maskelement.cpp */; };
+		2C18246D2C3117410029D770 /* canvas.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824442C3117410029D770 /* canvas.cpp */; };
+		2C18246E2C3117410029D770 /* parser.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824452C3117410029D770 /* parser.h */; };
+		2C18246F2C3117410029D770 /* property.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824462C3117410029D770 /* property.cpp */; };
+		2C1824702C3117410029D770 /* defselement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824472C3117410029D770 /* defselement.h */; };
+		2C1824712C3117410029D770 /* markerelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824482C3117410029D770 /* markerelement.h */; };
+		2C1824722C3117410029D770 /* useelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824492C3117410029D770 /* useelement.cpp */; };
+		2C1824732C3117410029D770 /* useelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18244A2C3117410029D770 /* useelement.h */; };
+		2C1824742C3117410029D770 /* lunasvg.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18244B2C3117410029D770 /* lunasvg.h */; };
+		2C1824752C3117410029D770 /* styledelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C18244C2C3117410029D770 /* styledelement.cpp */; };
+		2C1824762C3117410029D770 /* gelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C18244D2C3117410029D770 /* gelement.cpp */; };
+		2C1824772C3117410029D770 /* gelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18244E2C3117410029D770 /* gelement.h */; };
+		2C1824782C3117410029D770 /* stopelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C18244F2C3117410029D770 /* stopelement.cpp */; };
+		2C1824792C3117410029D770 /* styledelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824502C3117410029D770 /* styledelement.h */; };
+		2C18247A2C3117410029D770 /* markerelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824512C3117410029D770 /* markerelement.cpp */; };
+		2C18247B2C3117410029D770 /* paintelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824522C3117410029D770 /* paintelement.cpp */; };
+		2C18247C2C3117410029D770 /* element.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824532C3117410029D770 /* element.h */; };
+		2C18247D2C3117410029D770 /* maskelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824542C3117410029D770 /* maskelement.h */; };
+		2C18247E2C3117410029D770 /* geometryelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824552C3117410029D770 /* geometryelement.cpp */; };
+		2C18247F2C3117410029D770 /* layoutcontext.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824562C3117410029D770 /* layoutcontext.h */; };
+		2C1824802C3117410029D770 /* stopelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824572C3117410029D770 /* stopelement.h */; };
+		2C1824812C3117410029D770 /* layoutcontext.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824582C3117410029D770 /* layoutcontext.cpp */; };
+		2C1824822C3117410029D770 /* styleelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824592C3117410029D770 /* styleelement.cpp */; };
+		2C1824832C3117410029D770 /* element.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C18245A2C3117410029D770 /* element.cpp */; };
+		2C1824842C3117410029D770 /* property.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18245B2C3117410029D770 /* property.h */; };
+		2C1824852C3117410029D770 /* clippathelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18245C2C3117410029D770 /* clippathelement.h */; };
+		2C1824862C3117410029D770 /* canvas.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18245D2C3117410029D770 /* canvas.h */; };
+		2C1824872C3117410029D770 /* svgelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18245E2C3117410029D770 /* svgelement.h */; };
+		2C1824882C3117410029D770 /* graphicselement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C18245F2C3117410029D770 /* graphicselement.h */; };
+		2C1824892C3117410029D770 /* clippathelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824602C3117410029D770 /* clippathelement.cpp */; };
+		2C18248A2C3117410029D770 /* lunasvg.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824612C3117410029D770 /* lunasvg.cpp */; };
+		2C18248B2C3117410029D770 /* parser.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824622C3117410029D770 /* parser.cpp */; };
+		2C18248C2C3117410029D770 /* graphicselement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C1824632C3117410029D770 /* graphicselement.cpp */; };
+		2C18248D2C3117410029D770 /* parserutils.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C1824642C3117410029D770 /* parserutils.h */; };
 		2C27113E2A7EA6CF00BD4014 /* SivTrail.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C2711362A7EA6CE00BD4014 /* SivTrail.cpp */; };
 		2C27113F2A7EA6CF00BD4014 /* SivTrailMotion.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C2711382A7EA6CF00BD4014 /* SivTrailMotion.cpp */; };
 		2C2711402A7EA6CF00BD4014 /* ITrailRenderer.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2C27113A2A7EA6CF00BD4014 /* ITrailRenderer.hpp */; };
@@ -771,7 +752,6 @@
 		2C794B5E25C4083400034D81 /* CTexture_Metal.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C794B5C25C4083400034D81 /* CTexture_Metal.cpp */; };
 		2C794B6325C4241800034D81 /* GL4Texture.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C794B6125C4241800034D81 /* GL4Texture.cpp */; };
 		2C794B6425C4241800034D81 /* GL4Texture.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2C794B6225C4241800034D81 /* GL4Texture.hpp */; };
-		2C794B6625C4FD0400034D81 /* plutovg-dash.c in Sources */ = {isa = PBXBuildFile; fileRef = 2C794B6525C4FD0400034D81 /* plutovg-dash.c */; };
 		2C796EB125CA42130003B7EC /* libharfbuzz.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2C796EB025CA41DA0003B7EC /* libharfbuzz.a */; };
 		2C7A77932B3BF56400E40A53 /* fast_float.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C7A77922B3BF56400E40A53 /* fast_float.h */; };
 		2C7A779B2B41095C00E40A53 /* SivOpenAIEmbedding.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2C7A77952B41095C00E40A53 /* SivOpenAIEmbedding.cpp */; };
@@ -2167,47 +2147,6 @@
 		2CF962FA25A7F9AB006F55C9 /* Splines.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CF962F825A7F9AB006F55C9 /* Splines.cpp */; };
 		2CF962FB25A7F9AB006F55C9 /* Splines.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CF962F925A7F9AB006F55C9 /* Splines.h */; };
 		2CF9FD142490F3AE00EC8308 /* levenshtein-sse.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2CF9FD132490F3AE00EC8308 /* levenshtein-sse.hpp */; };
-		2CFABB04272E3ACB00939278 /* paintelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABADB272E3ACB00939278 /* paintelement.h */; };
-		2CFABB05272E3ACB00939278 /* symbolelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABADC272E3ACB00939278 /* symbolelement.h */; };
-		2CFABB06272E3ACB00939278 /* svgelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABADD272E3ACB00939278 /* svgelement.cpp */; };
-		2CFABB07272E3ACB00939278 /* symbolelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABADE272E3ACB00939278 /* symbolelement.cpp */; };
-		2CFABB08272E3ACB00939278 /* defselement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABADF272E3ACB00939278 /* defselement.cpp */; };
-		2CFABB09272E3ACB00939278 /* geometryelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAE0272E3ACB00939278 /* geometryelement.h */; };
-		2CFABB0A272E3ACB00939278 /* styleelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAE1272E3ACB00939278 /* styleelement.h */; };
-		2CFABB0B272E3ACB00939278 /* maskelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAE2272E3ACB00939278 /* maskelement.cpp */; };
-		2CFABB0C272E3ACB00939278 /* canvas.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAE3272E3ACB00939278 /* canvas.cpp */; };
-		2CFABB0D272E3ACB00939278 /* parser.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAE4272E3ACB00939278 /* parser.h */; };
-		2CFABB0E272E3ACB00939278 /* property.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAE5272E3ACB00939278 /* property.cpp */; };
-		2CFABB0F272E3ACB00939278 /* defselement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAE6272E3ACB00939278 /* defselement.h */; };
-		2CFABB10272E3ACB00939278 /* markerelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAE7272E3ACB00939278 /* markerelement.h */; };
-		2CFABB11272E3ACB00939278 /* useelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAE8272E3ACB00939278 /* useelement.cpp */; };
-		2CFABB12272E3ACB00939278 /* useelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAE9272E3ACB00939278 /* useelement.h */; };
-		2CFABB13272E3ACB00939278 /* lunasvg.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAEA272E3ACB00939278 /* lunasvg.h */; };
-		2CFABB14272E3ACB00939278 /* styledelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAEB272E3ACB00939278 /* styledelement.cpp */; };
-		2CFABB15272E3ACB00939278 /* gelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAEC272E3ACB00939278 /* gelement.cpp */; };
-		2CFABB16272E3ACB00939278 /* gelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAED272E3ACB00939278 /* gelement.h */; };
-		2CFABB17272E3ACB00939278 /* stopelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAEE272E3ACB00939278 /* stopelement.cpp */; };
-		2CFABB18272E3ACB00939278 /* styledelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAEF272E3ACB00939278 /* styledelement.h */; };
-		2CFABB19272E3ACB00939278 /* markerelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAF0272E3ACB00939278 /* markerelement.cpp */; };
-		2CFABB1A272E3ACB00939278 /* paintelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAF1272E3ACB00939278 /* paintelement.cpp */; };
-		2CFABB1B272E3ACB00939278 /* element.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAF2272E3ACB00939278 /* element.h */; };
-		2CFABB1C272E3ACB00939278 /* maskelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAF3272E3ACB00939278 /* maskelement.h */; };
-		2CFABB1D272E3ACB00939278 /* geometryelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAF4272E3ACB00939278 /* geometryelement.cpp */; };
-		2CFABB1E272E3ACB00939278 /* layoutcontext.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAF5272E3ACB00939278 /* layoutcontext.h */; };
-		2CFABB1F272E3ACB00939278 /* stopelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAF6272E3ACB00939278 /* stopelement.h */; };
-		2CFABB20272E3ACB00939278 /* layoutcontext.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAF7272E3ACB00939278 /* layoutcontext.cpp */; };
-		2CFABB21272E3ACB00939278 /* styleelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAF8272E3ACB00939278 /* styleelement.cpp */; };
-		2CFABB22272E3ACB00939278 /* element.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAF9272E3ACB00939278 /* element.cpp */; };
-		2CFABB23272E3ACB00939278 /* property.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAFA272E3ACB00939278 /* property.h */; };
-		2CFABB24272E3ACB00939278 /* clippathelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAFB272E3ACB00939278 /* clippathelement.h */; };
-		2CFABB25272E3ACB00939278 /* canvas.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAFC272E3ACB00939278 /* canvas.h */; };
-		2CFABB26272E3ACB00939278 /* svgelement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAFD272E3ACB00939278 /* svgelement.h */; };
-		2CFABB27272E3ACB00939278 /* graphicselement.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABAFE272E3ACB00939278 /* graphicselement.h */; };
-		2CFABB28272E3ACB00939278 /* clippathelement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABAFF272E3ACB00939278 /* clippathelement.cpp */; };
-		2CFABB29272E3ACB00939278 /* lunasvg.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABB00272E3ACB00939278 /* lunasvg.cpp */; };
-		2CFABB2A272E3ACB00939278 /* parser.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABB01272E3ACB00939278 /* parser.cpp */; };
-		2CFABB2B272E3ACB00939278 /* graphicselement.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFABB02272E3ACB00939278 /* graphicselement.cpp */; };
-		2CFABB2C272E3ACB00939278 /* parserutils.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CFABB03272E3ACB00939278 /* parserutils.h */; };
 		2CFB7DA8262A66BA00169B97 /* CTextInput.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2CFB7DA6262A66B900169B97 /* CTextInput.hpp */; };
 		2CFB7DA9262A66BA00169B97 /* CTextInput.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2CFB7DA7262A66B900169B97 /* CTextInput.cpp */; };
 		2CFB7DBC262AB4D800169B97 /* CClipboard.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 2CFB7DBA262AB4D800169B97 /* CClipboard.hpp */; };
@@ -2261,20 +2200,6 @@
 		2C063D3A26612A4F00368BEE /* DirectXMathVector.inl */ = {isa = PBXFileReference; lastKnownFileType = text; path = DirectXMathVector.inl; sourceTree = "<group>"; };
 		2C063D3B26612A4F00368BEE /* DirectXPackedVector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DirectXPackedVector.h; sourceTree = "<group>"; };
 		2C063D3C26612A4F00368BEE /* DirectXMathMatrix.inl */ = {isa = PBXFileReference; lastKnownFileType = text; path = DirectXMathMatrix.inl; sourceTree = "<group>"; };
-		2C0A4D532566A855002A4B5E /* plutovg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = plutovg.h; sourceTree = "<group>"; };
-		2C0A4D542566A855002A4B5E /* sw_ft_stroker.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sw_ft_stroker.c; sourceTree = "<group>"; };
-		2C0A4D552566A855002A4B5E /* sw_ft_math.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sw_ft_math.h; sourceTree = "<group>"; };
-		2C0A4D562566A855002A4B5E /* plutovg-paint.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-paint.c"; sourceTree = "<group>"; };
-		2C0A4D572566A855002A4B5E /* sw_ft_types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sw_ft_types.h; sourceTree = "<group>"; };
-		2C0A4D582566A855002A4B5E /* sw_ft_raster.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sw_ft_raster.c; sourceTree = "<group>"; };
-		2C0A4D5A2566A855002A4B5E /* plutovg-geometry.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-geometry.c"; sourceTree = "<group>"; };
-		2C0A4D5B2566A855002A4B5E /* sw_ft_stroker.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sw_ft_stroker.h; sourceTree = "<group>"; };
-		2C0A4D5C2566A855002A4B5E /* plutovg-blend.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-blend.c"; sourceTree = "<group>"; };
-		2C0A4D5D2566A855002A4B5E /* plutovg.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = plutovg.c; sourceTree = "<group>"; };
-		2C0A4D5E2566A855002A4B5E /* plutovg-private.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "plutovg-private.h"; sourceTree = "<group>"; };
-		2C0A4D5F2566A855002A4B5E /* plutovg-rle.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-rle.c"; sourceTree = "<group>"; };
-		2C0A4D602566A855002A4B5E /* sw_ft_raster.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sw_ft_raster.h; sourceTree = "<group>"; };
-		2C0A4D612566A855002A4B5E /* sw_ft_math.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sw_ft_math.c; sourceTree = "<group>"; };
 		2C0A4D7C256A1807002A4B5E /* nanoflann.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = nanoflann.hpp; sourceTree = "<group>"; };
 		2C0A4D85256A1C6C002A4B5E /* example */ = {isa = PBXFileReference; lastKnownFileType = folder; name = example; path = App/example; sourceTree = "<group>"; };
 		2C0A4D9C256A21E6002A4B5E /* sprite.metal */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.metal; path = sprite.metal; sourceTree = "<group>"; };
@@ -2324,174 +2249,65 @@
 		2C13C8B325B8FA9D0054B968 /* DetourAlloc.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = DetourAlloc.cpp; sourceTree = "<group>"; };
 		2C13C8EA25B95ABA0054B968 /* DirectoryWatcherDetail.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = DirectoryWatcherDetail.hpp; sourceTree = "<group>"; };
 		2C13C8EB25B95ABA0054B968 /* DirectoryWatcherDetail.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = DirectoryWatcherDetail.cpp; sourceTree = "<group>"; };
-		2C13C8F425BD29DC0054B968 /* compat-5.4.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "compat-5.4.h"; sourceTree = "<group>"; };
-		2C13C8F525BD29DC0054B968 /* compat-5.3.c.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "compat-5.3.c.h"; sourceTree = "<group>"; };
-		2C13C8F625BD29DC0054B968 /* lua_version.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = lua_version.hpp; sourceTree = "<group>"; };
-		2C13C8F725BD29DC0054B968 /* compat-5.3.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "compat-5.3.h"; sourceTree = "<group>"; };
-		2C13C8F825BD29DC0054B968 /* proxy_base.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = proxy_base.hpp; sourceTree = "<group>"; };
-		2C13C8F925BD29DC0054B968 /* stack_check_get_qualified.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_check_get_qualified.hpp; sourceTree = "<group>"; };
-		2C13C8FA25BD29DC0054B968 /* usertype_proxy.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype_proxy.hpp; sourceTree = "<group>"; };
-		2C13C8FB25BD29DC0054B968 /* usertype_core.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype_core.hpp; sourceTree = "<group>"; };
-		2C13C8FC25BD29DC0054B968 /* usertype_storage.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype_storage.hpp; sourceTree = "<group>"; };
-		2C13C8FD25BD29DC0054B968 /* metatable.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = metatable.hpp; sourceTree = "<group>"; };
-		2C13C8FE25BD29DC0054B968 /* load_result.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = load_result.hpp; sourceTree = "<group>"; };
-		2C13C8FF25BD29DC0054B968 /* stack_proxy_base.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_proxy_base.hpp; sourceTree = "<group>"; };
-		2C13C90025BD29DC0054B968 /* inheritance.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = inheritance.hpp; sourceTree = "<group>"; };
-		2C13C90125BD29DC0054B968 /* function_types_overloaded.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_types_overloaded.hpp; sourceTree = "<group>"; };
-		2C13C90225BD29DC0054B968 /* function_types_core.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_types_core.hpp; sourceTree = "<group>"; };
-		2C13C90325BD29DC0054B968 /* as_returns.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = as_returns.hpp; sourceTree = "<group>"; };
-		2C13C90425BD29DC0054B968 /* lua_table.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = lua_table.hpp; sourceTree = "<group>"; };
-		2C13C90525BD29DC0054B968 /* protected_handler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = protected_handler.hpp; sourceTree = "<group>"; };
-		2C13C90625BD29DC0054B968 /* unicode.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = unicode.hpp; sourceTree = "<group>"; };
-		2C13C90725BD29DC0054B968 /* make_reference.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = make_reference.hpp; sourceTree = "<group>"; };
-		2C13C90825BD29DC0054B968 /* bind_traits.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = bind_traits.hpp; sourceTree = "<group>"; };
-		2C13C90925BD29DC0054B968 /* userdata.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = userdata.hpp; sourceTree = "<group>"; };
-		2C13C90A25BD29DC0054B968 /* policies.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = policies.hpp; sourceTree = "<group>"; };
-		2C13C90B25BD29DC0054B968 /* sol.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = sol.hpp; sourceTree = "<group>"; };
-		2C13C90C25BD29DC0054B968 /* object_base.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = object_base.hpp; sourceTree = "<group>"; };
-		2C13C90D25BD29DC0054B968 /* stack_probe.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_probe.hpp; sourceTree = "<group>"; };
-		2C13C90E25BD29DC0054B968 /* function.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function.hpp; sourceTree = "<group>"; };
-		2C13C90F25BD29DC0054B968 /* function_types_stateless.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_types_stateless.hpp; sourceTree = "<group>"; };
-		2C13C91025BD29DC0054B968 /* ebco.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ebco.hpp; sourceTree = "<group>"; };
-		2C13C91125BD29DC0054B968 /* unique_usertype_traits.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = unique_usertype_traits.hpp; sourceTree = "<group>"; };
-		2C13C91225BD29DC0054B968 /* protected_function_result.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = protected_function_result.hpp; sourceTree = "<group>"; };
-		2C13C91325BD29DC0054B968 /* function_types.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_types.hpp; sourceTree = "<group>"; };
-		2C13C91425BD29DC0054B968 /* traits.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = traits.hpp; sourceTree = "<group>"; };
-		2C13C91525BD29DC0054B968 /* stack_pop.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_pop.hpp; sourceTree = "<group>"; };
-		2C13C91625BD29DC0054B968 /* config.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = config.hpp; sourceTree = "<group>"; };
-		2C13C91725BD29DC0054B968 /* tuple.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = tuple.hpp; sourceTree = "<group>"; };
-		2C13C91825BD29DC0054B968 /* protected_function.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = protected_function.hpp; sourceTree = "<group>"; };
-		2C13C91925BD29DC0054B968 /* debug.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = debug.hpp; sourceTree = "<group>"; };
-		2C13C91A25BD29DC0054B968 /* optional_implementation.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = optional_implementation.hpp; sourceTree = "<group>"; };
-		2C13C91B25BD29DC0054B968 /* table_iterator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = table_iterator.hpp; sourceTree = "<group>"; };
-		2C13C91C25BD29DC0054B968 /* stack_proxy.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_proxy.hpp; sourceTree = "<group>"; };
-		2C13C91D25BD29DC0054B968 /* deprecate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = deprecate.hpp; sourceTree = "<group>"; };
-		2C13C91E25BD29DC0054B968 /* reference.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = reference.hpp; sourceTree = "<group>"; };
-		2C13C91F25BD29DC0054B968 /* stack_get_qualified.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_get_qualified.hpp; sourceTree = "<group>"; };
-		2C13C92025BD29DC0054B968 /* table_core.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = table_core.hpp; sourceTree = "<group>"; };
-		2C13C92125BD29DC0054B968 /* error.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = error.hpp; sourceTree = "<group>"; };
-		2C13C92225BD29DC0054B968 /* error_handler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = error_handler.hpp; sourceTree = "<group>"; };
-		2C13C92325BD29DC0054B968 /* forward.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = forward.hpp; sourceTree = "<group>"; };
-		2C13C92425BD29DC0054B968 /* property.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = property.hpp; sourceTree = "<group>"; };
-		2C13C92525BD29DC0054B968 /* version.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = version.hpp; sourceTree = "<group>"; };
-		2C13C92625BD29DC0054B968 /* stack_check_unqualified.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_check_unqualified.hpp; sourceTree = "<group>"; };
-		2C13C92725BD29DC0054B968 /* dump_handler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = dump_handler.hpp; sourceTree = "<group>"; };
-		2C13C92825BD29DC0054B968 /* object.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = object.hpp; sourceTree = "<group>"; };
-		2C13C92925BD29DC0054B968 /* optional.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = optional.hpp; sourceTree = "<group>"; };
-		2C13C92A25BD29DC0054B968 /* state.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = state.hpp; sourceTree = "<group>"; };
-		2C13C92B25BD29DC0054B968 /* coroutine.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = coroutine.hpp; sourceTree = "<group>"; };
-		2C13C92C25BD29DC0054B968 /* stack_guard.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_guard.hpp; sourceTree = "<group>"; };
-		2C13C92D25BD29DC0054B968 /* string_view.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = string_view.hpp; sourceTree = "<group>"; };
-		2C13C92E25BD29DC0054B968 /* call.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = call.hpp; sourceTree = "<group>"; };
-		2C13C92F25BD29DC0054B968 /* pointer_like.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = pointer_like.hpp; sourceTree = "<group>"; };
-		2C13C93025BD29DC0054B968 /* state_view.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = state_view.hpp; sourceTree = "<group>"; };
-		2C13C93125BD29DC0054B968 /* stack_core.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_core.hpp; sourceTree = "<group>"; };
-		2C13C93225BD29DC0054B968 /* as_args.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = as_args.hpp; sourceTree = "<group>"; };
-		2C13C93325BD29DC0054B968 /* stack.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack.hpp; sourceTree = "<group>"; };
-		2C13C93425BD29DC0054B968 /* lua_value.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = lua_value.hpp; sourceTree = "<group>"; };
-		2C13C93525BD29DC0054B968 /* usertype.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype.hpp; sourceTree = "<group>"; };
-		2C13C93625BD29DC0054B968 /* stack_field.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_field.hpp; sourceTree = "<group>"; };
-		2C13C93725BD29DC0054B968 /* base_traits.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = base_traits.hpp; sourceTree = "<group>"; };
-		2C13C93825BD29DC0054B968 /* protect.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = protect.hpp; sourceTree = "<group>"; };
-		2C13C93925BD29DC0054B968 /* stack_check_qualified.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_check_qualified.hpp; sourceTree = "<group>"; };
-		2C13C93A25BD29DC0054B968 /* demangle.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = demangle.hpp; sourceTree = "<group>"; };
-		2C13C93B25BD29DC0054B968 /* raii.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = raii.hpp; sourceTree = "<group>"; };
-		2C13C93C25BD29DC0054B968 /* usertype_container_launch.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype_container_launch.hpp; sourceTree = "<group>"; };
-		2C13C93D25BD29DC0054B968 /* function_types_templated.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_types_templated.hpp; sourceTree = "<group>"; };
-		2C13C93E25BD29DC0054B968 /* variadic_args.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = variadic_args.hpp; sourceTree = "<group>"; };
-		2C13C93F25BD29DC0054B968 /* unsafe_function_result.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = unsafe_function_result.hpp; sourceTree = "<group>"; };
-		2C13C94025BD29DC0054B968 /* in_place.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = in_place.hpp; sourceTree = "<group>"; };
-		2C13C94125BD29DC0054B968 /* stack_get.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_get.hpp; sourceTree = "<group>"; };
-		2C13C94225BD29DC0054B968 /* thread.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = thread.hpp; sourceTree = "<group>"; };
-		2C13C94325BD29DC0054B968 /* unsafe_function.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = unsafe_function.hpp; sourceTree = "<group>"; };
-		2C13C94525BD29DC0054B968 /* usertype_container.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype_container.hpp; sourceTree = "<group>"; };
-		2C13C94625BD29DC0054B968 /* resolve.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = resolve.hpp; sourceTree = "<group>"; };
-		2C13C94725BD29DC0054B968 /* stack_check.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_check.hpp; sourceTree = "<group>"; };
-		2C13C94825BD29DC0054B968 /* wrapper.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = wrapper.hpp; sourceTree = "<group>"; };
-		2C13C94925BD29DC0054B968 /* stack_check_get_unqualified.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_check_get_unqualified.hpp; sourceTree = "<group>"; };
-		2C13C94A25BD29DC0054B968 /* table_proxy.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = table_proxy.hpp; sourceTree = "<group>"; };
-		2C13C94B25BD29DC0054B968 /* types.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = types.hpp; sourceTree = "<group>"; };
-		2C13C94C25BD29DC0054B968 /* tie.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = tie.hpp; sourceTree = "<group>"; };
-		2C13C94D25BD29DC0054B968 /* stack_check_get.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_check_get.hpp; sourceTree = "<group>"; };
-		2C13C94E25BD29DC0054B968 /* trampoline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = trampoline.hpp; sourceTree = "<group>"; };
-		2C13C94F25BD29DC0054B968 /* bytecode.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = bytecode.hpp; sourceTree = "<group>"; };
-		2C13C95025BD29DC0054B968 /* usertype_traits.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = usertype_traits.hpp; sourceTree = "<group>"; };
-		2C13C95125BD29DC0054B968 /* environment.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = environment.hpp; sourceTree = "<group>"; };
-		2C13C95225BD29DC0054B968 /* stack_iterator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_iterator.hpp; sourceTree = "<group>"; };
-		2C13C95325BD29DC0054B968 /* state_handling.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = state_handling.hpp; sourceTree = "<group>"; };
-		2C13C95425BD29DC0054B968 /* forward_detail.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = forward_detail.hpp; sourceTree = "<group>"; };
-		2C13C95525BD29DC0054B968 /* stack_push.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_push.hpp; sourceTree = "<group>"; };
-		2C13C95625BD29DC0054B968 /* compatibility.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = compatibility.hpp; sourceTree = "<group>"; };
-		2C13C95725BD29DC0054B968 /* variadic_results.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = variadic_results.hpp; sourceTree = "<group>"; };
-		2C13C95825BD29DC0054B968 /* overload.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = overload.hpp; sourceTree = "<group>"; };
-		2C13C95925BD29DC0054B968 /* stack_get_unqualified.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_get_unqualified.hpp; sourceTree = "<group>"; };
-		2C13C95A25BD29DC0054B968 /* function_result.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_result.hpp; sourceTree = "<group>"; };
-		2C13C95B25BD29DC0054B968 /* function_types_stateful.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = function_types_stateful.hpp; sourceTree = "<group>"; };
-		2C13C95C25BD29DC0054B968 /* table.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = table.hpp; sourceTree = "<group>"; };
-		2C13C95D25BD29DC0054B968 /* stack_reference.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = stack_reference.hpp; sourceTree = "<group>"; };
-		2C13C95F25BD29FC0054B968 /* lauxlib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lauxlib.c; sourceTree = "<group>"; };
-		2C13C96025BD29FC0054B968 /* lmem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lmem.h; sourceTree = "<group>"; };
-		2C13C96125BD29FC0054B968 /* llimits.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = llimits.h; sourceTree = "<group>"; };
-		2C13C96225BD29FC0054B968 /* luaconf.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = luaconf.h; sourceTree = "<group>"; };
-		2C13C96325BD29FC0054B968 /* lzio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lzio.h; sourceTree = "<group>"; };
-		2C13C96425BD29FC0054B968 /* lgc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lgc.h; sourceTree = "<group>"; };
-		2C13C96525BD29FC0054B968 /* liolib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = liolib.c; sourceTree = "<group>"; };
-		2C13C96625BD29FC0054B968 /* lopcodes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lopcodes.c; sourceTree = "<group>"; };
-		2C13C96725BD29FC0054B968 /* lstate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lstate.c; sourceTree = "<group>"; };
-		2C13C96825BD29FC0054B968 /* lua.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = lua.hpp; sourceTree = "<group>"; };
-		2C13C96925BD29FC0054B968 /* lobject.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lobject.c; sourceTree = "<group>"; };
-		2C13C96A25BD29FC0054B968 /* lualib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lualib.h; sourceTree = "<group>"; };
-		2C13C96B25BD29FC0054B968 /* lmathlib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lmathlib.c; sourceTree = "<group>"; };
-		2C13C96C25BD29FC0054B968 /* lopnames.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lopnames.h; sourceTree = "<group>"; };
-		2C13C96D25BD29FC0054B968 /* loadlib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = loadlib.c; sourceTree = "<group>"; };
-		2C13C96E25BD29FC0054B968 /* lvm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lvm.c; sourceTree = "<group>"; };
-		2C13C96F25BD29FC0054B968 /* lfunc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lfunc.c; sourceTree = "<group>"; };
-		2C13C97025BD29FC0054B968 /* lstrlib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lstrlib.c; sourceTree = "<group>"; };
-		2C13C97125BD29FC0054B968 /* lua.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lua.c; sourceTree = "<group>"; };
-		2C13C97225BD29FC0054B968 /* ldebug.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ldebug.h; sourceTree = "<group>"; };
-		2C13C97325BD29FC0054B968 /* linit.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = linit.c; sourceTree = "<group>"; };
-		2C13C97425BD29FC0054B968 /* lcode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lcode.h; sourceTree = "<group>"; };
-		2C13C97525BD29FC0054B968 /* lapi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lapi.h; sourceTree = "<group>"; };
-		2C13C97625BD29FC0054B968 /* lstring.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lstring.c; sourceTree = "<group>"; };
-		2C13C97725BD29FC0054B968 /* ldo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ldo.h; sourceTree = "<group>"; };
-		2C13C97825BD29FC0054B968 /* lundump.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lundump.c; sourceTree = "<group>"; };
-		2C13C97925BD29FC0054B968 /* lctype.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lctype.c; sourceTree = "<group>"; };
-		2C13C97A25BD29FC0054B968 /* ljumptab.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ljumptab.h; sourceTree = "<group>"; };
-		2C13C97B25BD29FC0054B968 /* llex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = llex.h; sourceTree = "<group>"; };
-		2C13C97C25BD29FC0054B968 /* ltm.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ltm.h; sourceTree = "<group>"; };
-		2C13C97D25BD29FC0054B968 /* ltable.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ltable.c; sourceTree = "<group>"; };
-		2C13C97E25BD29FC0054B968 /* lparser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lparser.h; sourceTree = "<group>"; };
-		2C13C97F25BD29FC0054B968 /* ldump.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ldump.c; sourceTree = "<group>"; };
-		2C13C98025BD29FC0054B968 /* lobject.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lobject.h; sourceTree = "<group>"; };
-		2C13C98125BD29FC0054B968 /* lstate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lstate.h; sourceTree = "<group>"; };
-		2C13C98225BD29FC0054B968 /* lopcodes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lopcodes.h; sourceTree = "<group>"; };
-		2C13C98325BD29FC0054B968 /* loslib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = loslib.c; sourceTree = "<group>"; };
-		2C13C98425BD29FC0054B968 /* lgc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lgc.c; sourceTree = "<group>"; };
-		2C13C98525BD29FC0054B968 /* lzio.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lzio.c; sourceTree = "<group>"; };
-		2C13C98625BD29FC0054B968 /* ldblib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ldblib.c; sourceTree = "<group>"; };
-		2C13C98725BD29FC0054B968 /* lutf8lib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lutf8lib.c; sourceTree = "<group>"; };
-		2C13C98825BD29FC0054B968 /* lmem.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lmem.c; sourceTree = "<group>"; };
-		2C13C98925BD29FC0054B968 /* lauxlib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lauxlib.h; sourceTree = "<group>"; };
-		2C13C98A25BD29FC0054B968 /* lvm.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lvm.h; sourceTree = "<group>"; };
-		2C13C98B25BD29FC0054B968 /* lcorolib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lcorolib.c; sourceTree = "<group>"; };
-		2C13C98C25BD29FC0054B968 /* lstring.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lstring.h; sourceTree = "<group>"; };
-		2C13C98D25BD29FC0054B968 /* lcode.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lcode.c; sourceTree = "<group>"; };
-		2C13C98E25BD29FC0054B968 /* ltablib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ltablib.c; sourceTree = "<group>"; };
-		2C13C98F25BD29FC0054B968 /* lapi.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lapi.c; sourceTree = "<group>"; };
-		2C13C99025BD29FC0054B968 /* lbaselib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lbaselib.c; sourceTree = "<group>"; };
-		2C13C99125BD29FC0054B968 /* lua.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lua.h; sourceTree = "<group>"; };
-		2C13C99225BD29FC0054B968 /* ldebug.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ldebug.c; sourceTree = "<group>"; };
-		2C13C99325BD29FC0054B968 /* lfunc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lfunc.h; sourceTree = "<group>"; };
-		2C13C99425BD29FC0054B968 /* lprefix.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lprefix.h; sourceTree = "<group>"; };
-		2C13C99525BD29FC0054B968 /* lparser.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = lparser.c; sourceTree = "<group>"; };
-		2C13C99625BD29FC0054B968 /* llex.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = llex.c; sourceTree = "<group>"; };
-		2C13C99725BD29FC0054B968 /* ltable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ltable.h; sourceTree = "<group>"; };
-		2C13C99825BD29FC0054B968 /* ltm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ltm.c; sourceTree = "<group>"; };
-		2C13C99925BD29FC0054B968 /* lctype.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lctype.h; sourceTree = "<group>"; };
-		2C13C99A25BD29FC0054B968 /* ldo.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ldo.c; sourceTree = "<group>"; };
-		2C13C99B25BD29FC0054B968 /* lundump.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lundump.h; sourceTree = "<group>"; };
 		2C1778B21CE0D5DB00BB8AD0 /* Siv3D-Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Siv3D-Test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2C1778BF1CE0D5DB00BB8AD0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2C18241C2C3117340029D770 /* plutovg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = plutovg.h; sourceTree = "<group>"; };
+		2C18241D2C3117340029D770 /* plutovg-ft-raster.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-ft-raster.c"; sourceTree = "<group>"; };
+		2C18241E2C3117340029D770 /* plutovg-ft-math.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "plutovg-ft-math.h"; sourceTree = "<group>"; };
+		2C18241F2C3117340029D770 /* plutovg-dash.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-dash.c"; sourceTree = "<group>"; };
+		2C1824202C3117340029D770 /* plutovg-paint.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-paint.c"; sourceTree = "<group>"; };
+		2C1824212C3117340029D770 /* FTL.TXT */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = FTL.TXT; sourceTree = "<group>"; };
+		2C1824222C3117340029D770 /* plutovg-ft-types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "plutovg-ft-types.h"; sourceTree = "<group>"; };
+		2C1824232C3117340029D770 /* plutovg-ft-stroker.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-ft-stroker.c"; sourceTree = "<group>"; };
+		2C1824242C3117340029D770 /* plutovg-geometry.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-geometry.c"; sourceTree = "<group>"; };
+		2C1824252C3117340029D770 /* plutovg-blend.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-blend.c"; sourceTree = "<group>"; };
+		2C1824262C3117340029D770 /* plutovg-ft-raster.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "plutovg-ft-raster.h"; sourceTree = "<group>"; };
+		2C1824272C3117340029D770 /* plutovg-ft-math.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-ft-math.c"; sourceTree = "<group>"; };
+		2C1824282C3117340029D770 /* plutovg.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = plutovg.c; sourceTree = "<group>"; };
+		2C1824292C3117340029D770 /* plutovg-private.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "plutovg-private.h"; sourceTree = "<group>"; };
+		2C18242A2C3117340029D770 /* plutovg-rle.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-rle.c"; sourceTree = "<group>"; };
+		2C18242B2C3117340029D770 /* plutovg-ft-stroker.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "plutovg-ft-stroker.h"; sourceTree = "<group>"; };
+		2C18243C2C3117410029D770 /* paintelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = paintelement.h; sourceTree = "<group>"; };
+		2C18243D2C3117410029D770 /* symbolelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = symbolelement.h; sourceTree = "<group>"; };
+		2C18243E2C3117410029D770 /* svgelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = svgelement.cpp; sourceTree = "<group>"; };
+		2C18243F2C3117410029D770 /* symbolelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = symbolelement.cpp; sourceTree = "<group>"; };
+		2C1824402C3117410029D770 /* defselement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = defselement.cpp; sourceTree = "<group>"; };
+		2C1824412C3117410029D770 /* geometryelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = geometryelement.h; sourceTree = "<group>"; };
+		2C1824422C3117410029D770 /* styleelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = styleelement.h; sourceTree = "<group>"; };
+		2C1824432C3117410029D770 /* maskelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = maskelement.cpp; sourceTree = "<group>"; };
+		2C1824442C3117410029D770 /* canvas.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = canvas.cpp; sourceTree = "<group>"; };
+		2C1824452C3117410029D770 /* parser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = parser.h; sourceTree = "<group>"; };
+		2C1824462C3117410029D770 /* property.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = property.cpp; sourceTree = "<group>"; };
+		2C1824472C3117410029D770 /* defselement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = defselement.h; sourceTree = "<group>"; };
+		2C1824482C3117410029D770 /* markerelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = markerelement.h; sourceTree = "<group>"; };
+		2C1824492C3117410029D770 /* useelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = useelement.cpp; sourceTree = "<group>"; };
+		2C18244A2C3117410029D770 /* useelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = useelement.h; sourceTree = "<group>"; };
+		2C18244B2C3117410029D770 /* lunasvg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lunasvg.h; sourceTree = "<group>"; };
+		2C18244C2C3117410029D770 /* styledelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = styledelement.cpp; sourceTree = "<group>"; };
+		2C18244D2C3117410029D770 /* gelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = gelement.cpp; sourceTree = "<group>"; };
+		2C18244E2C3117410029D770 /* gelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = gelement.h; sourceTree = "<group>"; };
+		2C18244F2C3117410029D770 /* stopelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = stopelement.cpp; sourceTree = "<group>"; };
+		2C1824502C3117410029D770 /* styledelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = styledelement.h; sourceTree = "<group>"; };
+		2C1824512C3117410029D770 /* markerelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = markerelement.cpp; sourceTree = "<group>"; };
+		2C1824522C3117410029D770 /* paintelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = paintelement.cpp; sourceTree = "<group>"; };
+		2C1824532C3117410029D770 /* element.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = element.h; sourceTree = "<group>"; };
+		2C1824542C3117410029D770 /* maskelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = maskelement.h; sourceTree = "<group>"; };
+		2C1824552C3117410029D770 /* geometryelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = geometryelement.cpp; sourceTree = "<group>"; };
+		2C1824562C3117410029D770 /* layoutcontext.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = layoutcontext.h; sourceTree = "<group>"; };
+		2C1824572C3117410029D770 /* stopelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stopelement.h; sourceTree = "<group>"; };
+		2C1824582C3117410029D770 /* layoutcontext.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = layoutcontext.cpp; sourceTree = "<group>"; };
+		2C1824592C3117410029D770 /* styleelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = styleelement.cpp; sourceTree = "<group>"; };
+		2C18245A2C3117410029D770 /* element.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = element.cpp; sourceTree = "<group>"; };
+		2C18245B2C3117410029D770 /* property.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = property.h; sourceTree = "<group>"; };
+		2C18245C2C3117410029D770 /* clippathelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = clippathelement.h; sourceTree = "<group>"; };
+		2C18245D2C3117410029D770 /* canvas.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = canvas.h; sourceTree = "<group>"; };
+		2C18245E2C3117410029D770 /* svgelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = svgelement.h; sourceTree = "<group>"; };
+		2C18245F2C3117410029D770 /* graphicselement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = graphicselement.h; sourceTree = "<group>"; };
+		2C1824602C3117410029D770 /* clippathelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = clippathelement.cpp; sourceTree = "<group>"; };
+		2C1824612C3117410029D770 /* lunasvg.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lunasvg.cpp; sourceTree = "<group>"; };
+		2C1824622C3117410029D770 /* parser.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = parser.cpp; sourceTree = "<group>"; };
+		2C1824632C3117410029D770 /* graphicselement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = graphicselement.cpp; sourceTree = "<group>"; };
+		2C1824642C3117410029D770 /* parserutils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = parserutils.h; sourceTree = "<group>"; };
 		2C22E2C11FD5BAF0002735AB /* Siv3D-Test.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Siv3D-Test.entitlements"; sourceTree = SOURCE_ROOT; };
 		2C2711332A7EA69900BD4014 /* Trail.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Trail.hpp; sourceTree = "<group>"; };
 		2C2711342A7EA69900BD4014 /* TrailMotion.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = TrailMotion.hpp; sourceTree = "<group>"; };
@@ -3229,7 +3045,6 @@
 		2C794B5C25C4083400034D81 /* CTexture_Metal.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = CTexture_Metal.cpp; sourceTree = "<group>"; };
 		2C794B6125C4241800034D81 /* GL4Texture.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = GL4Texture.cpp; sourceTree = "<group>"; };
 		2C794B6225C4241800034D81 /* GL4Texture.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = GL4Texture.hpp; sourceTree = "<group>"; };
-		2C794B6525C4FD0400034D81 /* plutovg-dash.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "plutovg-dash.c"; sourceTree = "<group>"; };
 		2C796EB025CA41DA0003B7EC /* libharfbuzz.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libharfbuzz.a; path = ../Siv3D/lib/macOS/harfbuzz/libharfbuzz.a; sourceTree = "<group>"; };
 		2C7A77922B3BF56400E40A53 /* fast_float.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fast_float.h; sourceTree = "<group>"; };
 		2C7A77952B41095C00E40A53 /* SivOpenAIEmbedding.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = SivOpenAIEmbedding.cpp; sourceTree = "<group>"; };
@@ -4045,7 +3860,6 @@
 		2CC8B65C28C752EE008C770A /* MeshGlyph.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MeshGlyph.hpp; sourceTree = "<group>"; };
 		2CC8B65D28C752EE008C770A /* ImageProcessing.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ImageProcessing.hpp; sourceTree = "<group>"; };
 		2CC8B65E28C752EE008C770A /* WindowStyle.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = WindowStyle.hpp; sourceTree = "<group>"; };
-		2CC8B65F28C752EE008C770A /* LuaScript.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = LuaScript.hpp; sourceTree = "<group>"; };
 		2CC8B66028C752EE008C770A /* CursorStyle.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = CursorStyle.hpp; sourceTree = "<group>"; };
 		2CC8B66128C752EE008C770A /* AssetInfo.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = AssetInfo.hpp; sourceTree = "<group>"; };
 		2CC8B66228C752EE008C770A /* PhongMaterial.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = PhongMaterial.hpp; sourceTree = "<group>"; };
@@ -5416,47 +5230,6 @@
 		2CF962F825A7F9AB006F55C9 /* Splines.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Splines.cpp; sourceTree = "<group>"; };
 		2CF962F925A7F9AB006F55C9 /* Splines.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Splines.h; sourceTree = "<group>"; };
 		2CF9FD132490F3AE00EC8308 /* levenshtein-sse.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = "levenshtein-sse.hpp"; sourceTree = "<group>"; };
-		2CFABADB272E3ACB00939278 /* paintelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = paintelement.h; sourceTree = "<group>"; };
-		2CFABADC272E3ACB00939278 /* symbolelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = symbolelement.h; sourceTree = "<group>"; };
-		2CFABADD272E3ACB00939278 /* svgelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = svgelement.cpp; sourceTree = "<group>"; };
-		2CFABADE272E3ACB00939278 /* symbolelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = symbolelement.cpp; sourceTree = "<group>"; };
-		2CFABADF272E3ACB00939278 /* defselement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = defselement.cpp; sourceTree = "<group>"; };
-		2CFABAE0272E3ACB00939278 /* geometryelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = geometryelement.h; sourceTree = "<group>"; };
-		2CFABAE1272E3ACB00939278 /* styleelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = styleelement.h; sourceTree = "<group>"; };
-		2CFABAE2272E3ACB00939278 /* maskelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = maskelement.cpp; sourceTree = "<group>"; };
-		2CFABAE3272E3ACB00939278 /* canvas.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = canvas.cpp; sourceTree = "<group>"; };
-		2CFABAE4272E3ACB00939278 /* parser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = parser.h; sourceTree = "<group>"; };
-		2CFABAE5272E3ACB00939278 /* property.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = property.cpp; sourceTree = "<group>"; };
-		2CFABAE6272E3ACB00939278 /* defselement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = defselement.h; sourceTree = "<group>"; };
-		2CFABAE7272E3ACB00939278 /* markerelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = markerelement.h; sourceTree = "<group>"; };
-		2CFABAE8272E3ACB00939278 /* useelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = useelement.cpp; sourceTree = "<group>"; };
-		2CFABAE9272E3ACB00939278 /* useelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = useelement.h; sourceTree = "<group>"; };
-		2CFABAEA272E3ACB00939278 /* lunasvg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lunasvg.h; sourceTree = "<group>"; };
-		2CFABAEB272E3ACB00939278 /* styledelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = styledelement.cpp; sourceTree = "<group>"; };
-		2CFABAEC272E3ACB00939278 /* gelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = gelement.cpp; sourceTree = "<group>"; };
-		2CFABAED272E3ACB00939278 /* gelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = gelement.h; sourceTree = "<group>"; };
-		2CFABAEE272E3ACB00939278 /* stopelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = stopelement.cpp; sourceTree = "<group>"; };
-		2CFABAEF272E3ACB00939278 /* styledelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = styledelement.h; sourceTree = "<group>"; };
-		2CFABAF0272E3ACB00939278 /* markerelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = markerelement.cpp; sourceTree = "<group>"; };
-		2CFABAF1272E3ACB00939278 /* paintelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = paintelement.cpp; sourceTree = "<group>"; };
-		2CFABAF2272E3ACB00939278 /* element.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = element.h; sourceTree = "<group>"; };
-		2CFABAF3272E3ACB00939278 /* maskelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = maskelement.h; sourceTree = "<group>"; };
-		2CFABAF4272E3ACB00939278 /* geometryelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = geometryelement.cpp; sourceTree = "<group>"; };
-		2CFABAF5272E3ACB00939278 /* layoutcontext.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = layoutcontext.h; sourceTree = "<group>"; };
-		2CFABAF6272E3ACB00939278 /* stopelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stopelement.h; sourceTree = "<group>"; };
-		2CFABAF7272E3ACB00939278 /* layoutcontext.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = layoutcontext.cpp; sourceTree = "<group>"; };
-		2CFABAF8272E3ACB00939278 /* styleelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = styleelement.cpp; sourceTree = "<group>"; };
-		2CFABAF9272E3ACB00939278 /* element.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = element.cpp; sourceTree = "<group>"; };
-		2CFABAFA272E3ACB00939278 /* property.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = property.h; sourceTree = "<group>"; };
-		2CFABAFB272E3ACB00939278 /* clippathelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = clippathelement.h; sourceTree = "<group>"; };
-		2CFABAFC272E3ACB00939278 /* canvas.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = canvas.h; sourceTree = "<group>"; };
-		2CFABAFD272E3ACB00939278 /* svgelement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = svgelement.h; sourceTree = "<group>"; };
-		2CFABAFE272E3ACB00939278 /* graphicselement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = graphicselement.h; sourceTree = "<group>"; };
-		2CFABAFF272E3ACB00939278 /* clippathelement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = clippathelement.cpp; sourceTree = "<group>"; };
-		2CFABB00272E3ACB00939278 /* lunasvg.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lunasvg.cpp; sourceTree = "<group>"; };
-		2CFABB01272E3ACB00939278 /* parser.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = parser.cpp; sourceTree = "<group>"; };
-		2CFABB02272E3ACB00939278 /* graphicselement.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = graphicselement.cpp; sourceTree = "<group>"; };
-		2CFABB03272E3ACB00939278 /* parserutils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = parserutils.h; sourceTree = "<group>"; };
 		2CFB7DA6262A66B900169B97 /* CTextInput.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = CTextInput.hpp; sourceTree = "<group>"; };
 		2CFB7DA7262A66B900169B97 /* CTextInput.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = CTextInput.cpp; sourceTree = "<group>"; };
 		2CFB7DBA262AB4D800169B97 /* CClipboard.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = CClipboard.hpp; sourceTree = "<group>"; };
@@ -5559,28 +5332,6 @@
 				2C063D3C26612A4F00368BEE /* DirectXMathMatrix.inl */,
 			);
 			path = DirectXMath;
-			sourceTree = "<group>";
-		};
-		2C0A4D522566A855002A4B5E /* plutovg */ = {
-			isa = PBXGroup;
-			children = (
-				2C0A4D5C2566A855002A4B5E /* plutovg-blend.c */,
-				2C794B6525C4FD0400034D81 /* plutovg-dash.c */,
-				2C0A4D5A2566A855002A4B5E /* plutovg-geometry.c */,
-				2C0A4D562566A855002A4B5E /* plutovg-paint.c */,
-				2C0A4D5F2566A855002A4B5E /* plutovg-rle.c */,
-				2C0A4D5D2566A855002A4B5E /* plutovg.c */,
-				2C0A4D612566A855002A4B5E /* sw_ft_math.c */,
-				2C0A4D582566A855002A4B5E /* sw_ft_raster.c */,
-				2C0A4D542566A855002A4B5E /* sw_ft_stroker.c */,
-				2C0A4D5E2566A855002A4B5E /* plutovg-private.h */,
-				2C0A4D532566A855002A4B5E /* plutovg.h */,
-				2C0A4D552566A855002A4B5E /* sw_ft_math.h */,
-				2C0A4D602566A855002A4B5E /* sw_ft_raster.h */,
-				2C0A4D5B2566A855002A4B5E /* sw_ft_stroker.h */,
-				2C0A4D572566A855002A4B5E /* sw_ft_types.h */,
-			);
-			path = plutovg;
 			sourceTree = "<group>";
 		};
 		2C0A4D7A256A1807002A4B5E /* nanoflann */ = {
@@ -5741,194 +5492,6 @@
 			path = DirectoryWatcher;
 			sourceTree = "<group>";
 		};
-		2C13C8F225BD29DC0054B968 /* sol */ = {
-			isa = PBXGroup;
-			children = (
-				2C13C8F325BD29DC0054B968 /* compatibility */,
-				2C13C8F825BD29DC0054B968 /* proxy_base.hpp */,
-				2C13C8F925BD29DC0054B968 /* stack_check_get_qualified.hpp */,
-				2C13C8FA25BD29DC0054B968 /* usertype_proxy.hpp */,
-				2C13C8FB25BD29DC0054B968 /* usertype_core.hpp */,
-				2C13C8FC25BD29DC0054B968 /* usertype_storage.hpp */,
-				2C13C8FD25BD29DC0054B968 /* metatable.hpp */,
-				2C13C8FE25BD29DC0054B968 /* load_result.hpp */,
-				2C13C8FF25BD29DC0054B968 /* stack_proxy_base.hpp */,
-				2C13C90025BD29DC0054B968 /* inheritance.hpp */,
-				2C13C90125BD29DC0054B968 /* function_types_overloaded.hpp */,
-				2C13C90225BD29DC0054B968 /* function_types_core.hpp */,
-				2C13C90325BD29DC0054B968 /* as_returns.hpp */,
-				2C13C90425BD29DC0054B968 /* lua_table.hpp */,
-				2C13C90525BD29DC0054B968 /* protected_handler.hpp */,
-				2C13C90625BD29DC0054B968 /* unicode.hpp */,
-				2C13C90725BD29DC0054B968 /* make_reference.hpp */,
-				2C13C90825BD29DC0054B968 /* bind_traits.hpp */,
-				2C13C90925BD29DC0054B968 /* userdata.hpp */,
-				2C13C90A25BD29DC0054B968 /* policies.hpp */,
-				2C13C90B25BD29DC0054B968 /* sol.hpp */,
-				2C13C90C25BD29DC0054B968 /* object_base.hpp */,
-				2C13C90D25BD29DC0054B968 /* stack_probe.hpp */,
-				2C13C90E25BD29DC0054B968 /* function.hpp */,
-				2C13C90F25BD29DC0054B968 /* function_types_stateless.hpp */,
-				2C13C91025BD29DC0054B968 /* ebco.hpp */,
-				2C13C91125BD29DC0054B968 /* unique_usertype_traits.hpp */,
-				2C13C91225BD29DC0054B968 /* protected_function_result.hpp */,
-				2C13C91325BD29DC0054B968 /* function_types.hpp */,
-				2C13C91425BD29DC0054B968 /* traits.hpp */,
-				2C13C91525BD29DC0054B968 /* stack_pop.hpp */,
-				2C13C91625BD29DC0054B968 /* config.hpp */,
-				2C13C91725BD29DC0054B968 /* tuple.hpp */,
-				2C13C91825BD29DC0054B968 /* protected_function.hpp */,
-				2C13C91925BD29DC0054B968 /* debug.hpp */,
-				2C13C91A25BD29DC0054B968 /* optional_implementation.hpp */,
-				2C13C91B25BD29DC0054B968 /* table_iterator.hpp */,
-				2C13C91C25BD29DC0054B968 /* stack_proxy.hpp */,
-				2C13C91D25BD29DC0054B968 /* deprecate.hpp */,
-				2C13C91E25BD29DC0054B968 /* reference.hpp */,
-				2C13C91F25BD29DC0054B968 /* stack_get_qualified.hpp */,
-				2C13C92025BD29DC0054B968 /* table_core.hpp */,
-				2C13C92125BD29DC0054B968 /* error.hpp */,
-				2C13C92225BD29DC0054B968 /* error_handler.hpp */,
-				2C13C92325BD29DC0054B968 /* forward.hpp */,
-				2C13C92425BD29DC0054B968 /* property.hpp */,
-				2C13C92525BD29DC0054B968 /* version.hpp */,
-				2C13C92625BD29DC0054B968 /* stack_check_unqualified.hpp */,
-				2C13C92725BD29DC0054B968 /* dump_handler.hpp */,
-				2C13C92825BD29DC0054B968 /* object.hpp */,
-				2C13C92925BD29DC0054B968 /* optional.hpp */,
-				2C13C92A25BD29DC0054B968 /* state.hpp */,
-				2C13C92B25BD29DC0054B968 /* coroutine.hpp */,
-				2C13C92C25BD29DC0054B968 /* stack_guard.hpp */,
-				2C13C92D25BD29DC0054B968 /* string_view.hpp */,
-				2C13C92E25BD29DC0054B968 /* call.hpp */,
-				2C13C92F25BD29DC0054B968 /* pointer_like.hpp */,
-				2C13C93025BD29DC0054B968 /* state_view.hpp */,
-				2C13C93125BD29DC0054B968 /* stack_core.hpp */,
-				2C13C93225BD29DC0054B968 /* as_args.hpp */,
-				2C13C93325BD29DC0054B968 /* stack.hpp */,
-				2C13C93425BD29DC0054B968 /* lua_value.hpp */,
-				2C13C93525BD29DC0054B968 /* usertype.hpp */,
-				2C13C93625BD29DC0054B968 /* stack_field.hpp */,
-				2C13C93725BD29DC0054B968 /* base_traits.hpp */,
-				2C13C93825BD29DC0054B968 /* protect.hpp */,
-				2C13C93925BD29DC0054B968 /* stack_check_qualified.hpp */,
-				2C13C93A25BD29DC0054B968 /* demangle.hpp */,
-				2C13C93B25BD29DC0054B968 /* raii.hpp */,
-				2C13C93C25BD29DC0054B968 /* usertype_container_launch.hpp */,
-				2C13C93D25BD29DC0054B968 /* function_types_templated.hpp */,
-				2C13C93E25BD29DC0054B968 /* variadic_args.hpp */,
-				2C13C93F25BD29DC0054B968 /* unsafe_function_result.hpp */,
-				2C13C94025BD29DC0054B968 /* in_place.hpp */,
-				2C13C94125BD29DC0054B968 /* stack_get.hpp */,
-				2C13C94225BD29DC0054B968 /* thread.hpp */,
-				2C13C94325BD29DC0054B968 /* unsafe_function.hpp */,
-				2C13C94525BD29DC0054B968 /* usertype_container.hpp */,
-				2C13C94625BD29DC0054B968 /* resolve.hpp */,
-				2C13C94725BD29DC0054B968 /* stack_check.hpp */,
-				2C13C94825BD29DC0054B968 /* wrapper.hpp */,
-				2C13C94925BD29DC0054B968 /* stack_check_get_unqualified.hpp */,
-				2C13C94A25BD29DC0054B968 /* table_proxy.hpp */,
-				2C13C94B25BD29DC0054B968 /* types.hpp */,
-				2C13C94C25BD29DC0054B968 /* tie.hpp */,
-				2C13C94D25BD29DC0054B968 /* stack_check_get.hpp */,
-				2C13C94E25BD29DC0054B968 /* trampoline.hpp */,
-				2C13C94F25BD29DC0054B968 /* bytecode.hpp */,
-				2C13C95025BD29DC0054B968 /* usertype_traits.hpp */,
-				2C13C95125BD29DC0054B968 /* environment.hpp */,
-				2C13C95225BD29DC0054B968 /* stack_iterator.hpp */,
-				2C13C95325BD29DC0054B968 /* state_handling.hpp */,
-				2C13C95425BD29DC0054B968 /* forward_detail.hpp */,
-				2C13C95525BD29DC0054B968 /* stack_push.hpp */,
-				2C13C95625BD29DC0054B968 /* compatibility.hpp */,
-				2C13C95725BD29DC0054B968 /* variadic_results.hpp */,
-				2C13C95825BD29DC0054B968 /* overload.hpp */,
-				2C13C95925BD29DC0054B968 /* stack_get_unqualified.hpp */,
-				2C13C95A25BD29DC0054B968 /* function_result.hpp */,
-				2C13C95B25BD29DC0054B968 /* function_types_stateful.hpp */,
-				2C13C95C25BD29DC0054B968 /* table.hpp */,
-				2C13C95D25BD29DC0054B968 /* stack_reference.hpp */,
-			);
-			path = sol;
-			sourceTree = "<group>";
-		};
-		2C13C8F325BD29DC0054B968 /* compatibility */ = {
-			isa = PBXGroup;
-			children = (
-				2C13C8F425BD29DC0054B968 /* compat-5.4.h */,
-				2C13C8F525BD29DC0054B968 /* compat-5.3.c.h */,
-				2C13C8F625BD29DC0054B968 /* lua_version.hpp */,
-				2C13C8F725BD29DC0054B968 /* compat-5.3.h */,
-			);
-			path = compatibility;
-			sourceTree = "<group>";
-		};
-		2C13C95E25BD29FC0054B968 /* lua */ = {
-			isa = PBXGroup;
-			children = (
-				2C13C95F25BD29FC0054B968 /* lauxlib.c */,
-				2C13C96025BD29FC0054B968 /* lmem.h */,
-				2C13C96125BD29FC0054B968 /* llimits.h */,
-				2C13C96225BD29FC0054B968 /* luaconf.h */,
-				2C13C96325BD29FC0054B968 /* lzio.h */,
-				2C13C96425BD29FC0054B968 /* lgc.h */,
-				2C13C96525BD29FC0054B968 /* liolib.c */,
-				2C13C96625BD29FC0054B968 /* lopcodes.c */,
-				2C13C96725BD29FC0054B968 /* lstate.c */,
-				2C13C96825BD29FC0054B968 /* lua.hpp */,
-				2C13C96925BD29FC0054B968 /* lobject.c */,
-				2C13C96A25BD29FC0054B968 /* lualib.h */,
-				2C13C96B25BD29FC0054B968 /* lmathlib.c */,
-				2C13C96C25BD29FC0054B968 /* lopnames.h */,
-				2C13C96D25BD29FC0054B968 /* loadlib.c */,
-				2C13C96E25BD29FC0054B968 /* lvm.c */,
-				2C13C96F25BD29FC0054B968 /* lfunc.c */,
-				2C13C97025BD29FC0054B968 /* lstrlib.c */,
-				2C13C97125BD29FC0054B968 /* lua.c */,
-				2C13C97225BD29FC0054B968 /* ldebug.h */,
-				2C13C97325BD29FC0054B968 /* linit.c */,
-				2C13C97425BD29FC0054B968 /* lcode.h */,
-				2C13C97525BD29FC0054B968 /* lapi.h */,
-				2C13C97625BD29FC0054B968 /* lstring.c */,
-				2C13C97725BD29FC0054B968 /* ldo.h */,
-				2C13C97825BD29FC0054B968 /* lundump.c */,
-				2C13C97925BD29FC0054B968 /* lctype.c */,
-				2C13C97A25BD29FC0054B968 /* ljumptab.h */,
-				2C13C97B25BD29FC0054B968 /* llex.h */,
-				2C13C97C25BD29FC0054B968 /* ltm.h */,
-				2C13C97D25BD29FC0054B968 /* ltable.c */,
-				2C13C97E25BD29FC0054B968 /* lparser.h */,
-				2C13C97F25BD29FC0054B968 /* ldump.c */,
-				2C13C98025BD29FC0054B968 /* lobject.h */,
-				2C13C98125BD29FC0054B968 /* lstate.h */,
-				2C13C98225BD29FC0054B968 /* lopcodes.h */,
-				2C13C98325BD29FC0054B968 /* loslib.c */,
-				2C13C98425BD29FC0054B968 /* lgc.c */,
-				2C13C98525BD29FC0054B968 /* lzio.c */,
-				2C13C98625BD29FC0054B968 /* ldblib.c */,
-				2C13C98725BD29FC0054B968 /* lutf8lib.c */,
-				2C13C98825BD29FC0054B968 /* lmem.c */,
-				2C13C98925BD29FC0054B968 /* lauxlib.h */,
-				2C13C98A25BD29FC0054B968 /* lvm.h */,
-				2C13C98B25BD29FC0054B968 /* lcorolib.c */,
-				2C13C98C25BD29FC0054B968 /* lstring.h */,
-				2C13C98D25BD29FC0054B968 /* lcode.c */,
-				2C13C98E25BD29FC0054B968 /* ltablib.c */,
-				2C13C98F25BD29FC0054B968 /* lapi.c */,
-				2C13C99025BD29FC0054B968 /* lbaselib.c */,
-				2C13C99125BD29FC0054B968 /* lua.h */,
-				2C13C99225BD29FC0054B968 /* ldebug.c */,
-				2C13C99325BD29FC0054B968 /* lfunc.h */,
-				2C13C99425BD29FC0054B968 /* lprefix.h */,
-				2C13C99525BD29FC0054B968 /* lparser.c */,
-				2C13C99625BD29FC0054B968 /* llex.c */,
-				2C13C99725BD29FC0054B968 /* ltable.h */,
-				2C13C99825BD29FC0054B968 /* ltm.c */,
-				2C13C99925BD29FC0054B968 /* lctype.h */,
-				2C13C99A25BD29FC0054B968 /* ldo.c */,
-				2C13C99B25BD29FC0054B968 /* lundump.h */,
-			);
-			path = lua;
-			sourceTree = "<group>";
-		};
 		2C15857F1F21FD87002687D2 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -5961,6 +5524,77 @@
 				2C47E59824AF3C7B0060E8A7 /* libboost_filesystem.a */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2C18241B2C3117340029D770 /* plutovg */ = {
+			isa = PBXGroup;
+			children = (
+				2C18241C2C3117340029D770 /* plutovg.h */,
+				2C18241D2C3117340029D770 /* plutovg-ft-raster.c */,
+				2C18241E2C3117340029D770 /* plutovg-ft-math.h */,
+				2C18241F2C3117340029D770 /* plutovg-dash.c */,
+				2C1824202C3117340029D770 /* plutovg-paint.c */,
+				2C1824212C3117340029D770 /* FTL.TXT */,
+				2C1824222C3117340029D770 /* plutovg-ft-types.h */,
+				2C1824232C3117340029D770 /* plutovg-ft-stroker.c */,
+				2C1824242C3117340029D770 /* plutovg-geometry.c */,
+				2C1824252C3117340029D770 /* plutovg-blend.c */,
+				2C1824262C3117340029D770 /* plutovg-ft-raster.h */,
+				2C1824272C3117340029D770 /* plutovg-ft-math.c */,
+				2C1824282C3117340029D770 /* plutovg.c */,
+				2C1824292C3117340029D770 /* plutovg-private.h */,
+				2C18242A2C3117340029D770 /* plutovg-rle.c */,
+				2C18242B2C3117340029D770 /* plutovg-ft-stroker.h */,
+			);
+			path = plutovg;
+			sourceTree = "<group>";
+		};
+		2C18243B2C3117410029D770 /* lunasvg */ = {
+			isa = PBXGroup;
+			children = (
+				2C18243C2C3117410029D770 /* paintelement.h */,
+				2C18243D2C3117410029D770 /* symbolelement.h */,
+				2C18243E2C3117410029D770 /* svgelement.cpp */,
+				2C18243F2C3117410029D770 /* symbolelement.cpp */,
+				2C1824402C3117410029D770 /* defselement.cpp */,
+				2C1824412C3117410029D770 /* geometryelement.h */,
+				2C1824422C3117410029D770 /* styleelement.h */,
+				2C1824432C3117410029D770 /* maskelement.cpp */,
+				2C1824442C3117410029D770 /* canvas.cpp */,
+				2C1824452C3117410029D770 /* parser.h */,
+				2C1824462C3117410029D770 /* property.cpp */,
+				2C1824472C3117410029D770 /* defselement.h */,
+				2C1824482C3117410029D770 /* markerelement.h */,
+				2C1824492C3117410029D770 /* useelement.cpp */,
+				2C18244A2C3117410029D770 /* useelement.h */,
+				2C18244B2C3117410029D770 /* lunasvg.h */,
+				2C18244C2C3117410029D770 /* styledelement.cpp */,
+				2C18244D2C3117410029D770 /* gelement.cpp */,
+				2C18244E2C3117410029D770 /* gelement.h */,
+				2C18244F2C3117410029D770 /* stopelement.cpp */,
+				2C1824502C3117410029D770 /* styledelement.h */,
+				2C1824512C3117410029D770 /* markerelement.cpp */,
+				2C1824522C3117410029D770 /* paintelement.cpp */,
+				2C1824532C3117410029D770 /* element.h */,
+				2C1824542C3117410029D770 /* maskelement.h */,
+				2C1824552C3117410029D770 /* geometryelement.cpp */,
+				2C1824562C3117410029D770 /* layoutcontext.h */,
+				2C1824572C3117410029D770 /* stopelement.h */,
+				2C1824582C3117410029D770 /* layoutcontext.cpp */,
+				2C1824592C3117410029D770 /* styleelement.cpp */,
+				2C18245A2C3117410029D770 /* element.cpp */,
+				2C18245B2C3117410029D770 /* property.h */,
+				2C18245C2C3117410029D770 /* clippathelement.h */,
+				2C18245D2C3117410029D770 /* canvas.h */,
+				2C18245E2C3117410029D770 /* svgelement.h */,
+				2C18245F2C3117410029D770 /* graphicselement.h */,
+				2C1824602C3117410029D770 /* clippathelement.cpp */,
+				2C1824612C3117410029D770 /* lunasvg.cpp */,
+				2C1824622C3117410029D770 /* parser.cpp */,
+				2C1824632C3117410029D770 /* graphicselement.cpp */,
+				2C1824642C3117410029D770 /* parserutils.h */,
+			);
+			path = lunasvg;
 			sourceTree = "<group>";
 		};
 		2C2711352A7EA6CE00BD4014 /* Trail */ = {
@@ -6409,8 +6043,7 @@
 				2C60AE22248158A400277281 /* infoware */,
 				2CF9FD122490F3AE00EC8308 /* levenshtein-sse */,
 				2C51D4CB2A9C700500808628 /* libmorton */,
-				2C13C95E25BD29FC0054B968 /* lua */,
-				2CFABADA272E3ACB00939278 /* lunasvg */,
+				2C18243B2C3117410029D770 /* lunasvg */,
 				2C44429F2427AA7C00557D51 /* miniutf */,
 				2C9566852645625F00539B85 /* minizip */,
 				2CEFB1752AB8588B005EBD5F /* msdfgen */,
@@ -6421,7 +6054,7 @@
 				2CB03B212807034B00398535 /* par_octasphere */,
 				2C695D50268EDDB400970FB3 /* par_shapes */,
 				2C636D892657A0BF00AF029F /* pffft */,
-				2C0A4D522566A855002A4B5E /* plutovg */,
+				2C18241B2C3117340029D770 /* plutovg */,
 				2C47B46D24DD97E3008D83BE /* qr-code-generator-library */,
 				2CBEBCAD2629D15F0077DDBF /* quirc */,
 				2C13C89525B8FA9D0054B968 /* RecastDetour */,
@@ -7837,7 +7470,6 @@
 				2C4564C92479193600DB01F0 /* parallel_hashmap */,
 				2CE18685249CC7A900ADD14A /* scope-guard */,
 				2C9D1077249A3D680096DA03 /* SFMT */,
-				2C13C8F225BD29DC0054B968 /* sol */,
 				2C4A83E22457E7A4007AAE76 /* Xoshiro-cpp */,
 			);
 			path = ThirdParty;
@@ -8639,7 +8271,6 @@
 				2CC8B42E28C752EC008C770A /* Logger.hpp */,
 				2CC8B4B328C752ED008C770A /* LogLevel.hpp */,
 				2CC8B6DD28C752EE008C770A /* LogType.hpp */,
-				2CC8B65F28C752EE008C770A /* LuaScript.hpp */,
 				2CC8B69A28C752EE008C770A /* ManagedScript.hpp */,
 				2CC8B4C828C752ED008C770A /* Mat3x2.hpp */,
 				2CC8B4BD28C752ED008C770A /* Mat3x3.hpp */,
@@ -13256,54 +12887,6 @@
 			path = "levenshtein-sse";
 			sourceTree = "<group>";
 		};
-		2CFABADA272E3ACB00939278 /* lunasvg */ = {
-			isa = PBXGroup;
-			children = (
-				2CFABADB272E3ACB00939278 /* paintelement.h */,
-				2CFABADC272E3ACB00939278 /* symbolelement.h */,
-				2CFABADD272E3ACB00939278 /* svgelement.cpp */,
-				2CFABADE272E3ACB00939278 /* symbolelement.cpp */,
-				2CFABADF272E3ACB00939278 /* defselement.cpp */,
-				2CFABAE0272E3ACB00939278 /* geometryelement.h */,
-				2CFABAE1272E3ACB00939278 /* styleelement.h */,
-				2CFABAE2272E3ACB00939278 /* maskelement.cpp */,
-				2CFABAE3272E3ACB00939278 /* canvas.cpp */,
-				2CFABAE4272E3ACB00939278 /* parser.h */,
-				2CFABAE5272E3ACB00939278 /* property.cpp */,
-				2CFABAE6272E3ACB00939278 /* defselement.h */,
-				2CFABAE7272E3ACB00939278 /* markerelement.h */,
-				2CFABAE8272E3ACB00939278 /* useelement.cpp */,
-				2CFABAE9272E3ACB00939278 /* useelement.h */,
-				2CFABAEA272E3ACB00939278 /* lunasvg.h */,
-				2CFABAEB272E3ACB00939278 /* styledelement.cpp */,
-				2CFABAEC272E3ACB00939278 /* gelement.cpp */,
-				2CFABAED272E3ACB00939278 /* gelement.h */,
-				2CFABAEE272E3ACB00939278 /* stopelement.cpp */,
-				2CFABAEF272E3ACB00939278 /* styledelement.h */,
-				2CFABAF0272E3ACB00939278 /* markerelement.cpp */,
-				2CFABAF1272E3ACB00939278 /* paintelement.cpp */,
-				2CFABAF2272E3ACB00939278 /* element.h */,
-				2CFABAF3272E3ACB00939278 /* maskelement.h */,
-				2CFABAF4272E3ACB00939278 /* geometryelement.cpp */,
-				2CFABAF5272E3ACB00939278 /* layoutcontext.h */,
-				2CFABAF6272E3ACB00939278 /* stopelement.h */,
-				2CFABAF7272E3ACB00939278 /* layoutcontext.cpp */,
-				2CFABAF8272E3ACB00939278 /* styleelement.cpp */,
-				2CFABAF9272E3ACB00939278 /* element.cpp */,
-				2CFABAFA272E3ACB00939278 /* property.h */,
-				2CFABAFB272E3ACB00939278 /* clippathelement.h */,
-				2CFABAFC272E3ACB00939278 /* canvas.h */,
-				2CFABAFD272E3ACB00939278 /* svgelement.h */,
-				2CFABAFE272E3ACB00939278 /* graphicselement.h */,
-				2CFABAFF272E3ACB00939278 /* clippathelement.cpp */,
-				2CFABB00272E3ACB00939278 /* lunasvg.cpp */,
-				2CFABB01272E3ACB00939278 /* parser.cpp */,
-				2CFABB02272E3ACB00939278 /* graphicselement.cpp */,
-				2CFABB03272E3ACB00939278 /* parserutils.h */,
-			);
-			path = lunasvg;
-			sourceTree = "<group>";
-		};
 		2CFB7DA5262A66B900169B97 /* TextInput */ = {
 			isa = PBXGroup;
 			children = (
@@ -13422,7 +13005,6 @@
 			files = (
 				2C2AA2CE25FF894D003F3EBC /* unix.h in Headers */,
 				2C43C89125C837F100D6D613 /* ftserv.h in Headers */,
-				2C0A4D662566A855002A4B5E /* sw_ft_types.h in Headers */,
 				2CC8BDB828C75332008C770A /* GlyphCacheCommon.hpp in Headers */,
 				2CE762A629326ECF00E410FF /* OscHostEndianness.h in Headers */,
 				2C13C8CB25B8FA9D0054B968 /* DetourNavMesh.h in Headers */,
@@ -13446,6 +13028,7 @@
 				2C5337DC2650BB5500CE0F1B /* tml.h in Headers */,
 				2C13C8BC25B8FA9D0054B968 /* DetourAssert.h in Headers */,
 				2CC8BDC228C75332008C770A /* FontData.hpp in Headers */,
+				2C18243A2C3117350029D770 /* plutovg-ft-stroker.h in Headers */,
 				2C43C8A025C837F100D6D613 /* svbdf.h in Headers */,
 				2CEFB4C52AB858DB005EBD5F /* SkFontMetrics.h in Headers */,
 				2CC8BD4C28C75331008C770A /* ZIPReaderDetail.hpp in Headers */,
@@ -13458,6 +13041,7 @@
 				2CEFB1C92AB8588C005EBD5F /* render-sdf.h in Headers */,
 				2CC8BBE728C7532F008C770A /* InputState.hpp in Headers */,
 				2CEFB4B72AB858DB005EBD5F /* SkVertices.h in Headers */,
+				2C18248D2C3117410029D770 /* parserutils.h in Headers */,
 				2CEFB4802AB858DB005EBD5F /* SkEncodedImageFormat.h in Headers */,
 				2CEFB4E82AB858DB005EBD5F /* SkShadowFlags.h in Headers */,
 				2CC8BCEA28C75331008C770A /* Renderer2DCommon.hpp in Headers */,
@@ -13466,19 +13050,14 @@
 				2C43C8BD25C837F100D6D613 /* tttables.h in Headers */,
 				2C44C06B264960D400A5E72A /* tiffiop.h in Headers */,
 				2CEFB68A2AB858DD005EBD5F /* SkOpSpan.h in Headers */,
-				2C13C9BE25BD29FC0054B968 /* lstate.h in Headers */,
 				2CC8BD2328C75331008C770A /* IAudio.hpp in Headers */,
 				2CEFB1D42AB8588C005EBD5F /* Contour.h in Headers */,
 				2C6390FA2539ABAB0030F18E /* CShader_Metal.hpp in Headers */,
-				2CFABB1B272E3ACB00939278 /* element.h in Headers */,
-				2C13C9A125BD29FC0054B968 /* lgc.h in Headers */,
-				2C13C9B925BD29FC0054B968 /* ltm.h in Headers */,
 				2CC8BB4A28C7532E008C770A /* SVGDetail.hpp in Headers */,
 				2CC8BD9828C75332008C770A /* IShader.hpp in Headers */,
 				2C636E522657F7D300AF029F /* soloud_file_hack_off.h in Headers */,
 				2CC8BBCB28C7532F008C770A /* P2WorldDetail.hpp in Headers */,
 				2CEFB6832AB858DD005EBD5F /* SkLineParameters.h in Headers */,
-				2C13C9BB25BD29FC0054B968 /* lparser.h in Headers */,
 				2CEFB69D2AB858DE005EBD5F /* SkPathOpsQuad.h in Headers */,
 				2CC8BD0928C75331008C770A /* SystemMisc.hpp in Headers */,
 				2C43C87525C837F000D6D613 /* public-macros.h in Headers */,
@@ -13530,13 +13109,14 @@
 				2C51D4D92A9C700500808628 /* morton3D_LUTs.h in Headers */,
 				2CC8BB6B28C7532F008C770A /* TCPServerDetail.hpp in Headers */,
 				2CEFB5012AB858DB005EBD5F /* SkAssert.h in Headers */,
-				2C13C9A025BD29FC0054B968 /* lzio.h in Headers */,
 				2C43C8B825C837F100D6D613 /* tttags.h in Headers */,
 				2CC8BE0528C75332008C770A /* IToastNotification.hpp in Headers */,
 				2C439F89241DCEA9001154C2 /* fast-dtoa.h in Headers */,
 				2CB18EC226B5A68700862C28 /* as_tokenizer.h in Headers */,
 				2C43C87625C837F000D6D613 /* ftcolor.h in Headers */,
+				2C18242E2C3117350029D770 /* plutovg-ft-math.h in Headers */,
 				2C28E94F2796816C0004E07D /* zstd_compress_literals.h in Headers */,
+				2C18246E2C3117410029D770 /* parser.h in Headers */,
 				2CFC214D25F739B400C51D0D /* hb-common.h in Headers */,
 				2C9566C22645626000539B85 /* mz_strm_wzaes.h in Headers */,
 				2C636EBA2657F7D300AF029F /* ted.h in Headers */,
@@ -13552,7 +13132,6 @@
 				2CC8BC2528C7532F008C770A /* CAssetMonitor.hpp in Headers */,
 				2C28E94B2796816C0004E07D /* zstd_opt.h in Headers */,
 				2CC8BCE328C75330008C770A /* CScript.hpp in Headers */,
-				2CFABB26272E3ACB00939278 /* svgelement.h in Headers */,
 				2C63A9C926A02BD000D13501 /* GL4Line3DBatch.hpp in Headers */,
 				2C636E622657F7D300AF029F /* soloud_wavstream.h in Headers */,
 				2CEFB4EA2AB858DB005EBD5F /* SkGainmapInfo.h in Headers */,
@@ -13576,15 +13155,14 @@
 				2CEFB6BE2AB858DE005EBD5F /* SkCubics.h in Headers */,
 				2CEFB1BF2AB8588C005EBD5F /* shape-description.h in Headers */,
 				2CEFB1B32AB8588C005EBD5F /* pixel-conversion.hpp in Headers */,
+				2C1824852C3117410029D770 /* clippathelement.h in Headers */,
 				2CC8BDD228C75332008C770A /* FontFace.hpp in Headers */,
 				2C28E95C2796816C0004E07D /* zstd_fast.h in Headers */,
 				2C44C070264960D400A5E72A /* tiffconf.h in Headers */,
-				2CFABB09272E3ACB00939278 /* geometryelement.h in Headers */,
 				2CC8BD3028C75331008C770A /* TCPClientDetail.hpp in Headers */,
 				2CEFB4FE2AB858DB005EBD5F /* SingleOwner.h in Headers */,
 				2C636E5D2657F7D300AF029F /* soloud_freeverbfilter.h in Headers */,
 				2CEFB6D52AB858DE005EBD5F /* SkScopeExit.h in Headers */,
-				2C13C99F25BD29FC0054B968 /* luaconf.h in Headers */,
 				2CEFB6D22AB858DE005EBD5F /* SkTSort.h in Headers */,
 				2C6C7823268895E300B3C44A /* GL4Mesh.hpp in Headers */,
 				2C43C8A325C837F100D6D613 /* svcid.h in Headers */,
@@ -13595,16 +13173,17 @@
 				2C43C8AC25C837F100D6D613 /* ftgasp.h in Headers */,
 				2CC8BE4728C75694008C770A /* IAudioDecoder.hpp in Headers */,
 				2CEFB4E12AB858DB005EBD5F /* SkShadowUtils.h in Headers */,
+				2C18247F2C3117410029D770 /* layoutcontext.h in Headers */,
 				2C9566F22645626000539B85 /* zconf.h in Headers */,
 				2C28E9532796816C0004E07D /* zstd_double_fast.h in Headers */,
 				2CC8BD9E28C75332008C770A /* IProfiler.hpp in Headers */,
 				2C2AA38A26009C74003F3EBC /* b2_math.h in Headers */,
 				2C43C87D25C837F000D6D613 /* sfnt.h in Headers */,
 				2C2AA35526009C74003F3EBC /* b2_chain_polygon_contact.h in Headers */,
+				2C1824872C3117410029D770 /* svgelement.h in Headers */,
 				2C423226242B155E00A16BCA /* xkb_unicode.h in Headers */,
 				2CE762AB29326ECF00E410FF /* OscReceivedElements.h in Headers */,
 				2CEFB4DD2AB858DB005EBD5F /* SkOrderedFontMgr.h in Headers */,
-				2C13C9C725BD29FC0054B968 /* lvm.h in Headers */,
 				2CEFB4DF2AB858DB005EBD5F /* SkParse.h in Headers */,
 				2CC5849F2648FE2A00C33E9F /* opus.h in Headers */,
 				2C44C06D264960D400A5E72A /* t4.h in Headers */,
@@ -13616,7 +13195,6 @@
 				2CC8BB7128C7532F008C770A /* BigFloatDetail.hpp in Headers */,
 				2CFC214B25F739B400C51D0D /* hb-face.h in Headers */,
 				2CFC214E25F739B400C51D0D /* hb-version.h in Headers */,
-				2C13C9A725BD29FC0054B968 /* lualib.h in Headers */,
 				2CC8BD2628C75331008C770A /* AudioData.hpp in Headers */,
 				2C2AA39626009C74003F3EBC /* b2_world.h in Headers */,
 				2CEFB4CE2AB858DB005EBD5F /* SkSize.h in Headers */,
@@ -13625,6 +13203,7 @@
 				2C43C86A25C837F000D6D613 /* ftsizes.h in Headers */,
 				2C2AA35126009C74003F3EBC /* b2_joint.h in Headers */,
 				2CC8BCEF28C75331008C770A /* Vertex2DBufferPointer.hpp in Headers */,
+				2C1824712C3117410029D770 /* markerelement.h in Headers */,
 				2C42323B242B155E00A16BCA /* mappings.h in Headers */,
 				2CC8BD3E28C75331008C770A /* CXInput_Null.hpp in Headers */,
 				2C43C89C25C837F100D6D613 /* svpsinfo.h in Headers */,
@@ -13653,8 +13232,8 @@
 				2C9566EB2645626000539B85 /* mz.h in Headers */,
 				2CC8BC0228C7532F008C770A /* ITextInput.hpp in Headers */,
 				2CC8BB7028C7532F008C770A /* MathParserDetail.hpp in Headers */,
+				2C1824772C3117410029D770 /* gelement.h in Headers */,
 				2C636E5C2657F7D300AF029F /* soloud_robotizefilter.h in Headers */,
-				2CFABB27272E3ACB00939278 /* graphicselement.h in Headers */,
 				2C636E5E2657F7D300AF029F /* soloud_dcremovalfilter.h in Headers */,
 				2CEFB68F2AB858DD005EBD5F /* SkReduceOrder.h in Headers */,
 				2CEFB4892AB858DB005EBD5F /* SkPoint3.h in Headers */,
@@ -13666,6 +13245,7 @@
 				2CEFB4A82AB858DB005EBD5F /* SkColor.h in Headers */,
 				2C2AA38326009C74003F3EBC /* b2_rope.h in Headers */,
 				2C28E9692796816C0004E07D /* zstd_ddict.h in Headers */,
+				2C1824742C3117410029D770 /* lunasvg.h in Headers */,
 				2CDE6E8B24A35C7B0048594F /* CRenderer2D_Metal.hpp in Headers */,
 				2CF21D26249FAA8F00C864C9 /* CWindow.hpp in Headers */,
 				2C2AA35726009C74003F3EBC /* b2_chain_circle_contact.h in Headers */,
@@ -13680,12 +13260,10 @@
 				2C6C781C2688959700B3C44A /* GL4Renderer3DCommand.hpp in Headers */,
 				2CEFB4A62AB858DB005EBD5F /* SkGraphics.h in Headers */,
 				2CEFB6D72AB858DE005EBD5F /* SkNoDestructor.h in Headers */,
-				2CFABB13272E3ACB00939278 /* lunasvg.h in Headers */,
 				2C28E96E2796816C0004E07D /* debug.h in Headers */,
 				2CEFB6AD2AB858DE005EBD5F /* SkOpEdgeBuilder.h in Headers */,
 				2C13C8C125B8FA9D0054B968 /* RecastAssert.h in Headers */,
 				2CEFB48A2AB858DB005EBD5F /* SkFontTypes.h in Headers */,
-				2C13C9BD25BD29FC0054B968 /* lobject.h in Headers */,
 				2CEFB1BB2AB8588C005EBD5F /* Scanline.h in Headers */,
 				2C43C86D25C837F000D6D613 /* ftmm.h in Headers */,
 				2CFC215A25F739B400C51D0D /* pnglibconf.h in Headers */,
@@ -13696,12 +13274,11 @@
 				2CC8BDCE28C75332008C770A /* IconData.hpp in Headers */,
 				2C43C89D25C837F100D6D613 /* svpfr.h in Headers */,
 				2C13C8B525B8FA9D0054B968 /* DetourAlloc.h in Headers */,
-				2C13C9B725BD29FC0054B968 /* ljumptab.h in Headers */,
 				2CFF9F6D24A47730000B5A17 /* MetalVertex2DBatch.hpp in Headers */,
 				2C481E1724460B5700A5D88D /* cpu_features_macros.h in Headers */,
 				2CC8BD7E28C75331008C770A /* CAddon.hpp in Headers */,
+				2C1824862C3117410029D770 /* canvas.h in Headers */,
 				2CB18EB226B5A68700862C28 /* as_gc.h in Headers */,
-				2C13C9D625BD29FC0054B968 /* lctype.h in Headers */,
 				2C27A9EE256E359400756617 /* GL4RasterizerState.hpp in Headers */,
 				2C636E582657F7D300AF029F /* soloud_tedsid.h in Headers */,
 				2CEFB49B2AB858DB005EBD5F /* SkAnnotation.h in Headers */,
@@ -13721,7 +13298,6 @@
 				2C2AA3A026009C74003F3EBC /* b2_world_callbacks.h in Headers */,
 				2CEFB4AA2AB858DB005EBD5F /* SkColorTable.h in Headers */,
 				2C6390F82539ABAB0030F18E /* MetalPixelShader.hpp in Headers */,
-				2CFABB12272E3ACB00939278 /* useelement.h in Headers */,
 				2C9566E52645626000539B85 /* mz_zip.h in Headers */,
 				2C44C065264960D400A5E72A /* tif_dir.h in Headers */,
 				2CEFB6A02AB858DE005EBD5F /* SkPathOpsTypes.h in Headers */,
@@ -13749,14 +13325,16 @@
 				2C44C06A264960D400A5E72A /* tiff.h in Headers */,
 				2C43C88A25C837F000D6D613 /* ftvalid.h in Headers */,
 				2CEFB4BA2AB858DB005EBD5F /* SkFontArguments.h in Headers */,
+				2C1824802C3117410029D770 /* stopelement.h in Headers */,
 				2C43C86E25C837F000D6D613 /* integer-types.h in Headers */,
 				2C43C8AF25C837F100D6D613 /* ftotval.h in Headers */,
 				2CC8BBF028C7532F008C770A /* CPrimitiveMesh.hpp in Headers */,
 				2C636E4B2657F7D300AF029F /* soloud_audiosource.h in Headers */,
 				2C28E94E2796816C0004E07D /* clevels.h in Headers */,
+				2C18247C2C3117410029D770 /* element.h in Headers */,
 				2CC8BBB928C7532F008C770A /* P2MouseJointDetail.hpp in Headers */,
-				2C13C9AF25BD29FC0054B968 /* ldebug.h in Headers */,
 				2CEFB4A02AB858DB005EBD5F /* SkDrawable.h in Headers */,
+				2C1824352C3117350029D770 /* plutovg-ft-raster.h in Headers */,
 				2CEFB4B02AB858DB005EBD5F /* SkRegion.h in Headers */,
 				2CEFB6C92AB858DE005EBD5F /* SkArenaAlloc.h in Headers */,
 				2C51D4D52A9C700500808628 /* morton3D.h in Headers */,
@@ -13778,14 +13356,12 @@
 				2C2AA37C26009C74003F3EBC /* b2_stack_allocator.h in Headers */,
 				2CC8BDAB28C75332008C770A /* agg_basics.h in Headers */,
 				2C28E9782796816D0004E07D /* bitstream.h in Headers */,
-				2C13C99D25BD29FC0054B968 /* lmem.h in Headers */,
 				2CC8BC1B28C7532F008C770A /* CEffect.hpp in Headers */,
 				2C43C8A825C837F100D6D613 /* ftoutln.h in Headers */,
 				2C43C88925C837F000D6D613 /* tttypes.h in Headers */,
 				2C47B6F324EAC8D9008D83BE /* GL4InternalTexture2D.hpp in Headers */,
 				2C28E9432796816C0004E07D /* hist.h in Headers */,
 				2CEFB6BC2AB858DE005EBD5F /* SkTSearch.h in Headers */,
-				2CFABB24272E3ACB00939278 /* clippathelement.h in Headers */,
 				2CC8BDEC28C75332008C770A /* IResource.hpp in Headers */,
 				2C8CA3AF261594A000BABD2D /* encode.h in Headers */,
 				2CEFB5042AB858DB005EBD5F /* SkTLogic.h in Headers */,
@@ -13796,6 +13372,7 @@
 				2CEFB1B02AB8588C005EBD5F /* MSDFErrorCorrection.h in Headers */,
 				2C6106E424DB04E300BDEF72 /* xxhash.h in Headers */,
 				2CC584A22648FE2A00C33E9F /* opus_types.h in Headers */,
+				2C1824312C3117350029D770 /* plutovg-ft-types.h in Headers */,
 				2C2AA37926009C74003F3EBC /* b2_weld_joint.h in Headers */,
 				2CEFB1C82AB8588C005EBD5F /* SignedDistance.h in Headers */,
 				2CEFB6E52AB858DE005EBD5F /* SkUTF.h in Headers */,
@@ -13823,7 +13400,6 @@
 				2C36F83A267F939200691B1C /* CRenderer3D_GL4.hpp in Headers */,
 				2CEFB4792AB858DB005EBD5F /* SkStream.h in Headers */,
 				2CE762A529326ECF00E410FF /* MessageMappingOscPacketListener.h in Headers */,
-				2C13C9C625BD29FC0054B968 /* lauxlib.h in Headers */,
 				2C39ECAA2564030E0021DF34 /* GL4Renderer2DCommand.hpp in Headers */,
 				2C43C8C725C837F100D6D613 /* ft2build.h in Headers */,
 				2CC8BDBA28C75332008C770A /* IGlyphCache.hpp in Headers */,
@@ -13838,7 +13414,6 @@
 				2C43C8BC25C837F100D6D613 /* ftimage.h in Headers */,
 				2CC8BC5128C75330008C770A /* IPrint.hpp in Headers */,
 				2CF21D1C249FAA8F00C864C9 /* CSystem.hpp in Headers */,
-				2CFABB0A272E3ACB00939278 /* styleelement.h in Headers */,
 				2CC8BDD628C75332008C770A /* CImageEncoder.hpp in Headers */,
 				2C62197226750F6A0088B175 /* uuid.h in Headers */,
 				2CC8BDB028C75332008C770A /* MSDFGlyphRenderer.hpp in Headers */,
@@ -13850,6 +13425,7 @@
 				2CEFB4882AB858DB005EBD5F /* SkPixelRef.h in Headers */,
 				2C43C8C325C837F100D6D613 /* ftmac.h in Headers */,
 				2CC8BBDF28C7532F008C770A /* ICursor.hpp in Headers */,
+				2C18247D2C3117410029D770 /* maskelement.h in Headers */,
 				2C439F7E241DCEA9001154C2 /* double-to-string.h in Headers */,
 				2CC8BDFF28C75332008C770A /* AnimatedGIFReaderDetail.hpp in Headers */,
 				2CC8BCF028C75331008C770A /* CurrentBatchStateChanges.hpp in Headers */,
@@ -13861,11 +13437,9 @@
 				2C2AA36E26009C74003F3EBC /* b2_polygon_contact.h in Headers */,
 				2C13C8BB25B8FA9D0054B968 /* Recast.h in Headers */,
 				2CFC215525F739B400C51D0D /* hb-blob.h in Headers */,
-				2CFABB1F272E3ACB00939278 /* stopelement.h in Headers */,
 				2C9566D52645626000539B85 /* mz_strm.h in Headers */,
 				2CEFB6EB2AB858DE005EBD5F /* SkBuffer.h in Headers */,
 				2CC8BB8F28C7532F008C770A /* RegExpDetail.hpp in Headers */,
-				2C13C9D425BD29FC0054B968 /* ltable.h in Headers */,
 				2C43C87A25C837F000D6D613 /* ftbbox.h in Headers */,
 				2C631E962687048C00166A8E /* CMesh_GL4.hpp in Headers */,
 				2CFB7DCD262AF32400169B97 /* CDragDrop.hpp in Headers */,
@@ -13873,11 +13447,11 @@
 				2C68508E24B768A800B98A7F /* BinaryReaderDetail.hpp in Headers */,
 				2C47B49324DD97F2008D83BE /* muParserBase.h in Headers */,
 				2CC8BBFA28C7532F008C770A /* GIFWriter.hpp in Headers */,
+				2C1824662C3117410029D770 /* symbolelement.h in Headers */,
 				2C4397952536163000F6AECD /* CShader_GL4.hpp in Headers */,
 				2CEFB4BD2AB858DB005EBD5F /* SkRefCnt.h in Headers */,
 				2CB18E9E26B5A68700862C28 /* as_parser.h in Headers */,
 				2CEFB4932AB858DB005EBD5F /* SkClipOp.h in Headers */,
-				2CFABB16272E3ACB00939278 /* gelement.h in Headers */,
 				2CEFB4CD2AB858DB005EBD5F /* SkFlattenable.h in Headers */,
 				2C47B6F524EAC8D9008D83BE /* CRenderer2D_GL4.hpp in Headers */,
 				2CB18EC426B5A68700862C28 /* as_module.h in Headers */,
@@ -13925,10 +13499,8 @@
 				2CC8BC5028C75330008C770A /* CPrint.hpp in Headers */,
 				2C636E432657F7D300AF029F /* soloud.h in Headers */,
 				2C2AA39B26009C74003F3EBC /* b2_collision.h in Headers */,
-				2CFABB2C272E3ACB00939278 /* parserutils.h in Headers */,
 				2CEFB4972AB858DB005EBD5F /* SkSamplingOptions.h in Headers */,
 				2C44C068264960D400A5E72A /* tif_fax3.h in Headers */,
-				2C13C99E25BD29FC0054B968 /* llimits.h in Headers */,
 				2C423254242B19D100A16BCA /* egl_context.h in Headers */,
 				2C4AEF882635CACB00D36CFC /* tinyxml2.h in Headers */,
 				2C636E512657F7D300AF029F /* soloud_fader.h in Headers */,
@@ -13958,6 +13530,8 @@
 				2CC8BB6528C7532F008C770A /* WAVEHeader.hpp in Headers */,
 				2C834D91248805D4006208B8 /* regparse.h in Headers */,
 				2CEFB4C82AB858DB005EBD5F /* SkBlurTypes.h in Headers */,
+				2C1824882C3117410029D770 /* graphicselement.h in Headers */,
+				2C18246B2C3117410029D770 /* styleelement.h in Headers */,
 				2CC8BE3D28C75333008C770A /* IConsole.hpp in Headers */,
 				2C2AA37A26009C74003F3EBC /* b2_dynamic_tree.h in Headers */,
 				2CEFB69F2AB858DE005EBD5F /* SkAddIntersections.h in Headers */,
@@ -13966,6 +13540,7 @@
 				2CC8BC2028C7532F008C770A /* EffectData.hpp in Headers */,
 				2CEFB6D12AB858DE005EBD5F /* SkMSAN.h in Headers */,
 				2CE762A429326ECF00E410FF /* OscPrintReceivedElements.h in Headers */,
+				2C1824702C3117410029D770 /* defselement.h in Headers */,
 				2C43C8C425C837F100D6D613 /* ftlcdfil.h in Headers */,
 				2C28E96F2796816C0004E07D /* pool.h in Headers */,
 				2CEFB4842AB858DB005EBD5F /* SkSwizzle.h in Headers */,
@@ -13982,13 +13557,13 @@
 				2CC8BE1A28C75332008C770A /* CImageDecoder.hpp in Headers */,
 				2CB18EB126B5A68700862C28 /* as_context.h in Headers */,
 				2CEFB1E32AB8588C005EBD5F /* msdfgen.h in Headers */,
+				2C1824792C3117410029D770 /* styledelement.h in Headers */,
 				2C2AA39426009C74003F3EBC /* b2_contact.h in Headers */,
 				2CEFB4A22AB858DB005EBD5F /* SkAlphaType.h in Headers */,
 				2C636E452657F7D300AF029F /* soloud_lofifilter.h in Headers */,
 				2CC8BC3B28C75330008C770A /* CRenderer3D_Null.hpp in Headers */,
 				2C4CBE5624370FFA00F8B7A6 /* glew.h in Headers */,
 				2C13C8C625B8FA9D0054B968 /* RecastAlloc.h in Headers */,
-				2C13C9D125BD29FC0054B968 /* lprefix.h in Headers */,
 				2CEFB6962AB858DD005EBD5F /* SkPathOpsConic.h in Headers */,
 				2C44C069264960D400A5E72A /* tif_predict.h in Headers */,
 				2C9566CF2645626000539B85 /* mz_strm_split.h in Headers */,
@@ -14002,7 +13577,6 @@
 				2CB18EA026B5A68700862C28 /* as_configgroup.h in Headers */,
 				2CEC7DC625FA4DD900704B99 /* exif.h in Headers */,
 				2CEFB1C72AB8588C005EBD5F /* save-tiff.h in Headers */,
-				2C13C9B825BD29FC0054B968 /* llex.h in Headers */,
 				2CEFB4F92AB858DB005EBD5F /* SkOnce.h in Headers */,
 				2C439F7C241DCEA9001154C2 /* bignum-dtoa.h in Headers */,
 				2CC8BC0E28C7532F008C770A /* INetwork.hpp in Headers */,
@@ -14014,13 +13588,11 @@
 				2CEFB4F82AB858DB005EBD5F /* SkTo.h in Headers */,
 				2CEFB48F2AB858DB005EBD5F /* SkSpan.h in Headers */,
 				2CB18E9C26B5A68700862C28 /* as_debug.h in Headers */,
-				2C13C9B425BD29FC0054B968 /* ldo.h in Headers */,
 				2CC8BBE428C7532F008C770A /* CursorState.hpp in Headers */,
 				2C9566E22645626000539B85 /* mz_zip_rw.h in Headers */,
 				2C43C8C025C837F100D6D613 /* ftmoderr.h in Headers */,
 				2C47B6F624EAC8D9008D83BE /* GL4Vertex2DBatch.hpp in Headers */,
 				2CB18EC826B5A68700862C28 /* as_tokendef.h in Headers */,
-				2C13C9A525BD29FC0054B968 /* lua.hpp in Headers */,
 				2CEFB4D42AB858DB005EBD5F /* SkNullCanvas.h in Headers */,
 				2CEFB6872AB858DD005EBD5F /* SkOpContour.h in Headers */,
 				2C28E9842796816D0004E07D /* zstd.h in Headers */,
@@ -14074,13 +13646,10 @@
 				2C834D8C248805D4006208B8 /* st.h in Headers */,
 				2CC8BD1328C75331008C770A /* IUserAction.hpp in Headers */,
 				2CC8BDC128C75332008C770A /* CFont.hpp in Headers */,
-				2C0A4D6E2566A855002A4B5E /* sw_ft_raster.h in Headers */,
 				2C47B49824DD97F2008D83BE /* muParserError.h in Headers */,
 				2CEFB4B92AB858DB005EBD5F /* SkSurfaceCharacterization.h in Headers */,
-				2CFABB0D272E3ACB00939278 /* parser.h in Headers */,
 				2CEFB4862AB858DB005EBD5F /* SkImageFilter.h in Headers */,
 				2CEFB4F52AB858DB005EBD5F /* SkDeque.h in Headers */,
-				2CFABB10272E3ACB00939278 /* markerelement.h in Headers */,
 				2C13C8B825B8FA9D0054B968 /* DetourNode.h in Headers */,
 				2C636E652657F7D300AF029F /* soloud_fftfilter.h in Headers */,
 				2CC8BD2728C75331008C770A /* DynamicAudioSource.hpp in Headers */,
@@ -14106,6 +13675,7 @@
 				2CC584832648246900C33E9F /* ogg.h in Headers */,
 				2CEFB50D2AB858DC005EBD5F /* SkFixed.h in Headers */,
 				2C28E9672796816C0004E07D /* zstd_decompress_internal.h in Headers */,
+				2C1824382C3117350029D770 /* plutovg-private.h in Headers */,
 				2CEFB50E2AB858DC005EBD5F /* SkAttributes.h in Headers */,
 				2CEFB50A2AB858DC005EBD5F /* SkMacros.h in Headers */,
 				2CC8BD5528C75331008C770A /* IGUI.hpp in Headers */,
@@ -14152,12 +13722,10 @@
 				2CC8BD0828C75331008C770A /* ISystem.hpp in Headers */,
 				2C794B6425C4241800034D81 /* GL4Texture.hpp in Headers */,
 				2CC8BD3B28C75331008C770A /* IXInput.hpp in Headers */,
-				2C13C9B125BD29FC0054B968 /* lcode.h in Headers */,
 				2CB18ED126B5A68700862C28 /* as_atomic.h in Headers */,
 				2CC8BDC828C75332008C770A /* FontResourceHolder.hpp in Headers */,
 				2CC8BD7928C75331008C770A /* VideoReaderDetail.hpp in Headers */,
 				2CEFB6DA2AB858DE005EBD5F /* SkAutoMalloc.h in Headers */,
-				2C0A4D692566A855002A4B5E /* sw_ft_stroker.h in Headers */,
 				2CEFB5002AB858DB005EBD5F /* SkTDArray.h in Headers */,
 				2CC8BDE828C75332008C770A /* IScene.hpp in Headers */,
 				2CC8BCF828C75331008C770A /* IMouse.hpp in Headers */,
@@ -14179,7 +13747,6 @@
 				2CC8BC5628C75330008C770A /* scriptbuilder.h in Headers */,
 				2CEFB4DE2AB858DB005EBD5F /* SkPaintFilterCanvas.h in Headers */,
 				2CEFB4EE2AB858DB005EBD5F /* SkIDChangeListener.h in Headers */,
-				2C13C9B225BD29FC0054B968 /* lapi.h in Headers */,
 				2C2AA2D025FF894D003F3EBC /* serial.h in Headers */,
 				2CEFB4D72AB858DB005EBD5F /* SkBase64.h in Headers */,
 				2C13C8B725B8FA9D0054B968 /* DetourNavMeshBuilder.h in Headers */,
@@ -14188,7 +13755,6 @@
 				2C28E9732796816D0004E07D /* threading.h in Headers */,
 				2C13C8B625B8FA9D0054B968 /* DetourNavMeshQuery.h in Headers */,
 				2C439F80241DCEA9001154C2 /* diy-fp.h in Headers */,
-				2C13C9D025BD29FC0054B968 /* lfunc.h in Headers */,
 				2C2AA3AE26009C74003F3EBC /* b2_edge_shape.h in Headers */,
 				2CE762A229326ECF00E410FF /* OscPacketListener.h in Headers */,
 				2C0A98D22A7BB93800402926 /* NinePatchDetail.hpp in Headers */,
@@ -14211,9 +13777,7 @@
 				2C43C88425C837F000D6D613 /* pshints.h in Headers */,
 				2CB03B232807034B00398535 /* par_octasphere.h in Headers */,
 				2C13C8B925B8FA9D0054B968 /* DetourCommon.h in Headers */,
-				2C13C9D825BD29FC0054B968 /* lundump.h in Headers */,
 				2C43C8A425C837F100D6D613 /* svttglyf.h in Headers */,
-				2C13C9C925BD29FC0054B968 /* lstring.h in Headers */,
 				2CB18EC126B5A68700862C28 /* as_string_util.h in Headers */,
 				2CEFB6C72AB858DE005EBD5F /* SkLeanWindows.h in Headers */,
 				2CEFB6ED2AB858DE005EBD5F /* SkHalf.h in Headers */,
@@ -14224,6 +13788,7 @@
 				2CC8BD2028C75331008C770A /* SoundTouchFunctions.hpp in Headers */,
 				2C2AA37826009C74003F3EBC /* b2_common.h in Headers */,
 				2CEFB4EB2AB858DB005EBD5F /* SkBitmaskEnum.h in Headers */,
+				2C1824842C3117410029D770 /* property.h in Headers */,
 				2CEFB47D2AB858DB005EBD5F /* SkPictureRecorder.h in Headers */,
 				2CEFB4D52AB858DB005EBD5F /* SkCamera.h in Headers */,
 				2CC8BDD328C75332008C770A /* CFont_Headless.hpp in Headers */,
@@ -14240,7 +13805,6 @@
 				2C43C88725C837F000D6D613 /* ftstream.h in Headers */,
 				2C43C89625C837F100D6D613 /* svttcmap.h in Headers */,
 				2C43C8B525C837F100D6D613 /* ftpfr.h in Headers */,
-				2CFABB05272E3ACB00939278 /* symbolelement.h in Headers */,
 				2C51D4DB2A9C700500808628 /* morton_BMI.h in Headers */,
 				2CEFB4B32AB858DB005EBD5F /* SkCanvas.h in Headers */,
 				2CEFB4A32AB858DB005EBD5F /* SkTypeface.h in Headers */,
@@ -14252,12 +13816,12 @@
 				2CEFB4912AB858DB005EBD5F /* SkRSXform.h in Headers */,
 				2CEFB50B2AB858DC005EBD5F /* SkTPin.h in Headers */,
 				2C28E9832796816D0004E07D /* zstd_errors.h in Headers */,
+				2C1824732C3117410029D770 /* useelement.h in Headers */,
 				2C27A9EF256E359400756617 /* GL4SamplerState.hpp in Headers */,
 				2CEFB47C2AB858DB005EBD5F /* SkUnPreMultiply.h in Headers */,
 				2CEFB4D02AB858DB005EBD5F /* SkPathOps.h in Headers */,
 				2C13C8EC25B95ABA0054B968 /* DirectoryWatcherDetail.hpp in Headers */,
 				2C43C8C525C837F100D6D613 /* ftbdf.h in Headers */,
-				2C0A4D6C2566A855002A4B5E /* plutovg-private.h in Headers */,
 				2CC8BD5328C75331008C770A /* CGUI.hpp in Headers */,
 				2C2AA39926009C74003F3EBC /* b2_growable_stack.h in Headers */,
 				2CC8BCF528C75331008C770A /* HTMLWriterDetail.hpp in Headers */,
@@ -14268,15 +13832,12 @@
 				2CF9FD142490F3AE00EC8308 /* levenshtein-sse.hpp in Headers */,
 				2CEFB6AF2AB858DE005EBD5F /* SkOpAngle.h in Headers */,
 				2CEFB1B22AB8588C005EBD5F /* Projection.h in Headers */,
-				2C13C9A925BD29FC0054B968 /* lopnames.h in Headers */,
 				2CB7D4EF2556E247007EB42E /* CMouse.hpp in Headers */,
 				2CEFB6D42AB858DE005EBD5F /* SkVx.h in Headers */,
 				2C28E96D2796816C0004E07D /* xxhash.h in Headers */,
 				2CC8BDB228C75332008C770A /* OutlineGlyphRenderer.hpp in Headers */,
 				2C28E9422796816C0004E07D /* zstd_compress_internal.h in Headers */,
-				2CFABB04272E3ACB00939278 /* paintelement.h in Headers */,
 				2C42322C242B155E00A16BCA /* nsgl_context.h in Headers */,
-				2C0A4D642566A855002A4B5E /* sw_ft_math.h in Headers */,
 				2CEFB4C42AB858DB005EBD5F /* SkPathEffect.h in Headers */,
 				2C636E492657F7D300AF029F /* soloud_flangerfilter.h in Headers */,
 				2CC8BBB128C7532F008C770A /* IAsset.hpp in Headers */,
@@ -14322,7 +13883,6 @@
 				2CEFB4E62AB858DB005EBD5F /* SkWeakRefCnt.h in Headers */,
 				2CC8BC4A28C75330008C770A /* NavMeshDetail.hpp in Headers */,
 				2CC8BBB028C7532F008C770A /* IAssetDetail.hpp in Headers */,
-				2CFABB1E272E3ACB00939278 /* layoutcontext.h in Headers */,
 				2CEFB4A52AB858DB005EBD5F /* SkRasterHandleAllocator.h in Headers */,
 				2CEFB1DA2AB8588C005EBD5F /* arithmetics.hpp in Headers */,
 				2C43C88C25C837F000D6D613 /* fttrace.h in Headers */,
@@ -14344,16 +13904,13 @@
 				2CC8BDB628C75332008C770A /* SDFGlyphRenderer.hpp in Headers */,
 				2CB18EE926B5A68700862C28 /* as_texts.h in Headers */,
 				2C28E9622796816C0004E07D /* cover.h in Headers */,
-				2C0A4D622566A855002A4B5E /* plutovg.h in Headers */,
 				2CEFB6DC2AB858DE005EBD5F /* SkRandom.h in Headers */,
-				2CFABB0F272E3ACB00939278 /* defselement.h in Headers */,
 				2C43C89925C837F100D6D613 /* svpscmap.h in Headers */,
 				2CEFB4FD2AB858DB005EBD5F /* SkFeatures.h in Headers */,
 				2CC8BC4628C75330008C770A /* AudioGroupDetail.hpp in Headers */,
 				2CC8BD0E28C75331008C770A /* Siv3DEngine.hpp in Headers */,
 				2C43C89825C837F100D6D613 /* svgldict.h in Headers */,
 				2CC8BDB528C75332008C770A /* BitmapGlyphRenderer.hpp in Headers */,
-				2C13C9BF25BD29FC0054B968 /* lopcodes.h in Headers */,
 				2CB18EAF26B5A68700862C28 /* as_outputbuffer.h in Headers */,
 				2C43C89A25C837F100D6D613 /* svkern.h in Headers */,
 				2CC8BE2828C75332008C770A /* CAudioEncoder.hpp in Headers */,
@@ -14381,12 +13938,11 @@
 				2C28E9452796816C0004E07D /* zstd_ldm_geartab.h in Headers */,
 				2CEFB4FA2AB858DB005EBD5F /* SkAlignedStorage.h in Headers */,
 				2C636E5A2657F7D300AF029F /* soloud_echofilter.h in Headers */,
-				2CFABB1C272E3ACB00939278 /* maskelement.h in Headers */,
+				2C1824652C3117410029D770 /* paintelement.h in Headers */,
 				2CEFB4F42AB858DB005EBD5F /* SkTemplates.h in Headers */,
 				2CC8BD5928C75331008C770A /* CModel.hpp in Headers */,
 				2CFC215825F739B400C51D0D /* hb-ft.h in Headers */,
 				2CEFB5122AB858DC005EBD5F /* SkSLSampleUsage.h in Headers */,
-				2C13C9CE25BD29FC0054B968 /* lua.h in Headers */,
 				2CEFB5022AB858DB005EBD5F /* SkTypeTraits.h in Headers */,
 				2CEFB1C52AB8588C005EBD5F /* Shape.h in Headers */,
 				2C43C88225C837F000D6D613 /* psaux.h in Headers */,
@@ -14394,11 +13950,9 @@
 				2CC8BDBE28C75332008C770A /* BitmapGlyphCache.hpp in Headers */,
 				2C636E502657F7D300AF029F /* soloud_speech.h in Headers */,
 				2CFC214A25F739B400C51D0D /* hb-set.h in Headers */,
-				2CFABB23272E3ACB00939278 /* property.h in Headers */,
 				2CC8BBE328C7532F008C770A /* CCursor_Null.hpp in Headers */,
 				2CC8BD9B28C75332008C770A /* AssetHandleManager.hpp in Headers */,
 				2C43C8B625C837F100D6D613 /* ftgxval.h in Headers */,
-				2CFABB25272E3ACB00939278 /* canvas.h in Headers */,
 				2C9566F52645626000539B85 /* mz_strm_os.h in Headers */,
 				2C6C658529C16F1A009298ED /* json-patch.hpp in Headers */,
 				2C68509124B768A800B98A7F /* CConsole.hpp in Headers */,
@@ -14418,12 +13972,13 @@
 				2CE762B229326ECF00E410FF /* IpEndpointName.h in Headers */,
 				2CEFB6A42AB858DE005EBD5F /* SkOpSegment.h in Headers */,
 				2CEFB4D92AB858DB005EBD5F /* SkParsePath.h in Headers */,
+				2C18246A2C3117410029D770 /* geometryelement.h in Headers */,
 				2CEFB4A12AB858DB005EBD5F /* SkTileMode.h in Headers */,
 				2CEFB6CF2AB858DE005EBD5F /* SkASAN.h in Headers */,
 				2CC8BD0728C75331008C770A /* SystemLog.hpp in Headers */,
 				2CEFB5062AB858DB005EBD5F /* SkSpan_impl.h in Headers */,
 				2C636E572657F7D300AF029F /* soloud_file.h in Headers */,
-				2CFABB18272E3ACB00939278 /* styledelement.h in Headers */,
+				2C18242C2C3117350029D770 /* plutovg.h in Headers */,
 				2CC8BCEB28C75331008C770A /* Vertex2DBuilder.hpp in Headers */,
 				2CEFB6862AB858DD005EBD5F /* SkPathOpsCurve.h in Headers */,
 				2CEFB4EF2AB858DB005EBD5F /* SkSafe32.h in Headers */,
@@ -14543,7 +14098,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2CFABB14272E3ACB00939278 /* styledelement.cpp in Sources */,
 				2CEFB6982AB858DE005EBD5F /* SkPathOpsCurve.cpp in Sources */,
 				2C2AA38026009C74003F3EBC /* b2_rope.cpp in Sources */,
 				2CEFB1B72AB8588C005EBD5F /* equation-solver.cpp in Sources */,
@@ -14554,12 +14108,12 @@
 				2C9566DD2645626000539B85 /* mz_compat.c in Sources */,
 				2CC8BE2328C75332008C770A /* SivTransformer3D.cpp in Sources */,
 				2CC8BCCF28C75330008C770A /* ScriptPutText.cpp in Sources */,
+				2C18246C2C3117410029D770 /* maskelement.cpp in Sources */,
 				2CC8BDA028C75332008C770A /* CProfiler.cpp in Sources */,
+				2C18247B2C3117410029D770 /* paintelement.cpp in Sources */,
 				2CC8BCDC28C75330008C770A /* ScriptColor.cpp in Sources */,
-				2CFABB0C272E3ACB00939278 /* canvas.cpp in Sources */,
 				2CC8BCBD28C75330008C770A /* ScriptFloat2.cpp in Sources */,
 				2CC8BD7028C75331008C770A /* GIFDecoder.cpp in Sources */,
-				2C13C9BC25BD29FC0054B968 /* ldump.c in Sources */,
 				2CC8BC1A28C7532F008C770A /* SivEmoji.cpp in Sources */,
 				2CC8BBEE28C7532F008C770A /* CPrimitiveMesh.cpp in Sources */,
 				2C636E662657F7D300AF029F /* soloud_core_filterops.cpp in Sources */,
@@ -14567,11 +14121,15 @@
 				2CC8BB6828C7532F008C770A /* CacheDirectory.cpp in Sources */,
 				2CC8BCC528C75330008C770A /* ScriptOpenMode.cpp in Sources */,
 				2C6C658929C16F1A009298ED /* json-schema-draft7.json.cpp in Sources */,
+				2C1824752C3117410029D770 /* styledelement.cpp in Sources */,
+				2C1824302C3117350029D770 /* plutovg-paint.c in Sources */,
 				2C9566D72645626000539B85 /* mz_strm_mem.c in Sources */,
 				2CC584472646319400C33E9F /* MemoryMappedFileViewDetail.cpp in Sources */,
 				2C7A779E2B41095C00E40A53 /* SivOpenAIImage.cpp in Sources */,
 				2C60AE80248158A500277281 /* vendor_model_name_windows.cpp in Sources */,
 				2CC8BCD028C75330008C770A /* ScriptPeriodic.cpp in Sources */,
+				2C1824692C3117410029D770 /* defselement.cpp in Sources */,
+				2C18248B2C3117410029D770 /* parser.cpp in Sources */,
 				2CC8BB7228C7532F008C770A /* SivBigFloat.cpp in Sources */,
 				2CC8BB7D28C7532F008C770A /* SivTextureRegion.cpp in Sources */,
 				2CE8D1452616107200C75FBB /* ChildProcessDetail.mm in Sources */,
@@ -14604,13 +14162,12 @@
 				2CC8BB7C28C7532F008C770A /* SivTransformer2D.cpp in Sources */,
 				2CC8BE3B28C75333008C770A /* SivGraphics3D.cpp in Sources */,
 				2CC8BB8E28C7532F008C770A /* SivParseInt.cpp in Sources */,
-				2C13C9B325BD29FC0054B968 /* lstring.c in Sources */,
 				2CB18EA726B5A68700862C28 /* as_string_util.cpp in Sources */,
+				2C18247E2C3117410029D770 /* geometryelement.cpp in Sources */,
 				2CFF9F6424A46481000B5A17 /* osmesa_context.c in Sources */,
 				2CC8BBEB28C7532F008C770A /* SivDateTime.cpp in Sources */,
 				2C834D93248805D4006208B8 /* euc_jp.c in Sources */,
 				2CC8BC7828C75330008C770A /* ScriptTextWriter.cpp in Sources */,
-				2C13C9D725BD29FC0054B968 /* ldo.c in Sources */,
 				2C636E922657F7D300AF029F /* soloud_echofilter.cpp in Sources */,
 				2CC8BCF428C75331008C770A /* SivHTMLWriter.cpp in Sources */,
 				2C636EBE2657F7D300AF029F /* soloud_vizsn.cpp in Sources */,
@@ -14632,7 +14189,6 @@
 				2C4397912536163000F6AECD /* GL4PixelShader.cpp in Sources */,
 				2C60AE82248158A500277281 /* memory_windows.cpp in Sources */,
 				2CC8BC1528C7532F008C770A /* SivPixelShaderAssetData.cpp in Sources */,
-				2CFABB20272E3ACB00939278 /* layoutcontext.cpp in Sources */,
 				2CC8BDD728C75332008C770A /* CImageEncoder.cpp in Sources */,
 				2C636E6A2657F7D300AF029F /* soloud_fader.cpp in Sources */,
 				2C68508C24B768A800B98A7F /* SivDate_macOS_Linux.cpp in Sources */,
@@ -14646,7 +14202,6 @@
 				2CC8BBBB28C7532F008C770A /* P2DistanceJointDetail.cpp in Sources */,
 				2CC8BCA528C75330008C770A /* ScriptQuad.cpp in Sources */,
 				2CC8BCB328C75330008C770A /* ScriptFormat.cpp in Sources */,
-				2C13C9C125BD29FC0054B968 /* lgc.c in Sources */,
 				2C13C8C425B8FA9D0054B968 /* DetourCommon.cpp in Sources */,
 				2CC8BD7F28C75331008C770A /* AddonFactory.cpp in Sources */,
 				2CC8BD6E28C75331008C770A /* BMPDecoder.cpp in Sources */,
@@ -14659,7 +14214,6 @@
 				2CC8BCC028C75330008C770A /* ScriptImageFormat.cpp in Sources */,
 				2CF21D14249FAA8F00C864C9 /* RendererFactory.mm in Sources */,
 				2CB18EB426B5A68700862C28 /* as_context.cpp in Sources */,
-				2CFABB28272E3ACB00939278 /* clippathelement.cpp in Sources */,
 				2CC8BBC428C7532F008C770A /* P2World.cpp in Sources */,
 				2CC8BCE928C75331008C770A /* SivArcEmitter2D.cpp in Sources */,
 				2CC8BDC328C75332008C770A /* CFont_Headless.cpp in Sources */,
@@ -14671,7 +14225,6 @@
 				2CB18E9A26B5A68700862C28 /* as_gc.cpp in Sources */,
 				2CC8BD6228C75331008C770A /* PPMEncoder.cpp in Sources */,
 				2CC8BC0828C7532F008C770A /* SivBuffer2D.cpp in Sources */,
-				2C13C9A225BD29FC0054B968 /* liolib.c in Sources */,
 				2CC8BCF728C75331008C770A /* SivMouse.cpp in Sources */,
 				2CC8BDCD28C75332008C770A /* FontCommon.cpp in Sources */,
 				2C636E9B2657F7D300AF029F /* soloud_vic.cpp in Sources */,
@@ -14711,11 +14264,9 @@
 				2CC8BDF528C75332008C770A /* SivColormap.cpp in Sources */,
 				2CC8BD4E28C75331008C770A /* SivShape2D.cpp in Sources */,
 				2CC8BC1228C7532F008C770A /* SivTimer.cpp in Sources */,
-				2C0A4D6D2566A855002A4B5E /* plutovg-rle.c in Sources */,
 				2CC8BD5F28C75331008C770A /* SivScopedColorMul2D.cpp in Sources */,
 				2CC8BC6528C75330008C770A /* ScriptTextStyle.cpp in Sources */,
 				2CEFB1BA2AB8588C005EBD5F /* Vector2.cpp in Sources */,
-				2C13C9C225BD29FC0054B968 /* lzio.c in Sources */,
 				2CC8BB8028C7532F008C770A /* TextWriterDetail.cpp in Sources */,
 				2C47B6F824EAC8D9008D83BE /* CRenderer2D_GL4.cpp in Sources */,
 				2CC8BB7B28C7532F008C770A /* SivLineString.cpp in Sources */,
@@ -14743,7 +14294,6 @@
 				2CB18EDB26B5A68700862C28 /* as_module.cpp in Sources */,
 				2CFE19A12555B221005826A1 /* CKeyboard.cpp in Sources */,
 				2CC8BDF328C75332008C770A /* CAudioDecoder.cpp in Sources */,
-				2CFABB17272E3ACB00939278 /* stopelement.cpp in Sources */,
 				2CC8BC4C28C75330008C770A /* SivScopedColorAdd2D.cpp in Sources */,
 				2CEFB6C82AB858DE005EBD5F /* SkBuffer.cpp in Sources */,
 				2CEFB7072AB859DB005EBD5F /* SkRect.cpp in Sources */,
@@ -14757,10 +14307,8 @@
 				2CF21D16249FAA8F00C864C9 /* CRenderer_GL4.cpp in Sources */,
 				2CC8BDD128C75332008C770A /* FontData.cpp in Sources */,
 				2CC8BC8728C75330008C770A /* ScriptFontMethod.cpp in Sources */,
-				2CFABB07272E3ACB00939278 /* symbolelement.cpp in Sources */,
 				2C63910C2539D0BE0030F18E /* MetalSamplerState.mm in Sources */,
 				2CC8BD5C28C75331008C770A /* SivModel.cpp in Sources */,
-				2C13C9D525BD29FC0054B968 /* ltm.c in Sources */,
 				2CC8BBDE28C7532F008C770A /* SivHash.cpp in Sources */,
 				2C834DA4248805D4006208B8 /* utf32_be.c in Sources */,
 				2CEFB6EE2AB858DE005EBD5F /* SkMathPriv.cpp in Sources */,
@@ -14768,7 +14316,6 @@
 				2CC8BD8228C75331008C770A /* SivChildProcess.cpp in Sources */,
 				2C2AA37226009C74003F3EBC /* b2_mouse_joint.cpp in Sources */,
 				2C47B49024DD97F2008D83BE /* muParserBase.cpp in Sources */,
-				2C0A4D672566A855002A4B5E /* sw_ft_raster.c in Sources */,
 				2C27113E2A7EA6CF00BD4014 /* SivTrail.cpp in Sources */,
 				2C636E772657F7D300AF029F /* soloud_core_3d.cpp in Sources */,
 				2CC8BBF128C7532F008C770A /* SivFormatUtility.cpp in Sources */,
@@ -14802,10 +14349,10 @@
 				2CC8BDEA28C75332008C770A /* SivScene.cpp in Sources */,
 				2C2AA36726009C74003F3EBC /* b2_contact_manager.cpp in Sources */,
 				2CEFB1D12AB8588C005EBD5F /* Shape.cpp in Sources */,
-				2C0A4D6B2566A855002A4B5E /* plutovg.c in Sources */,
 				2C57E9B22923A58700FB32FC /* ScriptCamera2DParameters.cpp in Sources */,
 				2CC8BC7728C75330008C770A /* ScriptNone_t.cpp in Sources */,
 				2C834D8D248805D4006208B8 /* ascii.c in Sources */,
+				2C1824782C3117410029D770 /* stopelement.cpp in Sources */,
 				2C834D8B248805D4006208B8 /* big5.c in Sources */,
 				2C42321C242B155E00A16BCA /* cocoa_init.m in Sources */,
 				2CC8BD3A28C75331008C770A /* SivMemoryMappedFileView.cpp in Sources */,
@@ -14813,12 +14360,12 @@
 				2CC8BBC528C7532F008C770A /* P2LineString.cpp in Sources */,
 				2C47B49D24DD97F2008D83BE /* muParserError.cpp in Sources */,
 				2C834DBB248805D4006208B8 /* sjis_prop.c in Sources */,
+				2C18242F2C3117350029D770 /* plutovg-dash.c in Sources */,
 				2CC8BCB528C75330008C770A /* ScriptTextToSpeech.cpp in Sources */,
 				2CC8BD3628C75331008C770A /* SivMicrophoneInfo.cpp in Sources */,
 				2CC8BD3428C75331008C770A /* SivBezier3.cpp in Sources */,
 				2C60AE74248158A500277281 /* all.cpp in Sources */,
 				2C636E972657F7D300AF029F /* soloud_flangerfilter.cpp in Sources */,
-				2C13C9C025BD29FC0054B968 /* loslib.c in Sources */,
 				2C533740264E0EE600CE0F1B /* AIFFDecoder.cpp in Sources */,
 				2CB18EE626B5A68700862C28 /* as_string.cpp in Sources */,
 				2C834DBF248805D4006208B8 /* iso8859_10.c in Sources */,
@@ -14832,7 +14379,6 @@
 				2CEFB6D62AB858DE005EBD5F /* SkDeque.cpp in Sources */,
 				2CC8BB4D28C7532E008C770A /* SivBasicCamera3D.cpp in Sources */,
 				2C0A98D12A7BB93800402926 /* SivNinePatch.cpp in Sources */,
-				2C13C9AC25BD29FC0054B968 /* lfunc.c in Sources */,
 				2C60AE7B248158A500277281 /* quantities_cache_windows.cpp in Sources */,
 				2CC8BE3328C75333008C770A /* SivKeyboard.cpp in Sources */,
 				2C27113F2A7EA6CF00BD4014 /* SivTrailMotion.cpp in Sources */,
@@ -14864,7 +14410,6 @@
 				2CC8BBA728C7532F008C770A /* SivProfilerStat.cpp in Sources */,
 				2C636E932657F7D300AF029F /* soloud_fftfilter.cpp in Sources */,
 				2CC8BB6F28C7532F008C770A /* SivMathParser.cpp in Sources */,
-				2C13C9D325BD29FC0054B968 /* llex.c in Sources */,
 				2CEFB6EC2AB858DE005EBD5F /* SkTDArray.cpp in Sources */,
 				2CC8BB6328C7532F008C770A /* OggVorbisDecoder.cpp in Sources */,
 				2C636E982657F7D300AF029F /* soloud_freeverbfilter.cpp in Sources */,
@@ -14901,7 +14446,6 @@
 				2CEFB6AC2AB858DE005EBD5F /* SkOpContour.cpp in Sources */,
 				2CC8BDF028C75332008C770A /* AudioDecoderFactory.cpp in Sources */,
 				2CC8BC1928C7532F008C770A /* SivPlayingCard.cpp in Sources */,
-				2C13C9CB25BD29FC0054B968 /* ltablib.c in Sources */,
 				2C13C8C025B8FA9D0054B968 /* DetourNavMesh.cpp in Sources */,
 				2C60AE96248158A500277281 /* sysctl_darwin.cpp in Sources */,
 				2CC8BDDF28C75332008C770A /* SivTextureAssetData.cpp in Sources */,
@@ -14923,8 +14467,10 @@
 				2CBEBCB42629D15F0077DDBF /* version_db.c in Sources */,
 				2CC8BE1628C75332008C770A /* SivError.cpp in Sources */,
 				2CC8BD8628C75331008C770A /* TextureCommon.cpp in Sources */,
+				2C18248A2C3117410029D770 /* lunasvg.cpp in Sources */,
 				2C28E9512796816C0004E07D /* hist.c in Sources */,
 				2CC8BCFF28C75331008C770A /* SivDirectoryWatcher.cpp in Sources */,
+				2C18246D2C3117410029D770 /* canvas.cpp in Sources */,
 				2CC8BBA128C7532F008C770A /* SivFileFilter.cpp in Sources */,
 				2CFB7DBD262AB4D800169B97 /* CClipboard.mm in Sources */,
 				2CC8BCA628C75330008C770A /* ScriptGraphics2D.cpp in Sources */,
@@ -14935,7 +14481,6 @@
 				2CC8BE3C28C75333008C770A /* ConsoleFactory.cpp in Sources */,
 				2CC8BDA128C75332008C770A /* SivProfiler.cpp in Sources */,
 				2CC8BBD728C7532F008C770A /* SivUnicode.cpp in Sources */,
-				2C13C9CA25BD29FC0054B968 /* lcode.c in Sources */,
 				2CC8BE3928C75333008C770A /* SivVector3D.cpp in Sources */,
 				2C423244242B155E00A16BCA /* context.c in Sources */,
 				2CC8BC7128C75330008C770A /* ScriptEllipse.cpp in Sources */,
@@ -14952,12 +14497,12 @@
 				2C2AA36926009C74003F3EBC /* b2_edge_polygon_contact.cpp in Sources */,
 				2C636E672657F7D300AF029F /* soloud_fft_lut.cpp in Sources */,
 				2CC8BC0528C7532F008C770A /* SivColor.cpp in Sources */,
+				2C18248C2C3117410029D770 /* graphicselement.cpp in Sources */,
 				2CE8D1422616107200C75FBB /* NSTaskWrapper.mm in Sources */,
 				2CB18EB726B5A68700862C28 /* as_parser.cpp in Sources */,
 				2CC8BCDE28C75330008C770A /* ScriptTexturedCircle.cpp in Sources */,
 				2CEFB6B22AB858DE005EBD5F /* SkOpSpan.cpp in Sources */,
 				2CC8BDFA28C75332008C770A /* SivKlattTTS.cpp in Sources */,
-				2C0A4D682566A855002A4B5E /* plutovg-geometry.c in Sources */,
 				2CEFB68C2AB858DD005EBD5F /* SkPathOpsSimplify.cpp in Sources */,
 				2CE762CF29327C5700E410FF /* SivOSCSender.cpp in Sources */,
 				2CC8BDEE28C75332008C770A /* SivResource.cpp in Sources */,
@@ -14971,7 +14516,6 @@
 				2CC8BCE728C75330008C770A /* SivImage.cpp in Sources */,
 				2CC8BCC128C75330008C770A /* ScriptAudioFormat.cpp in Sources */,
 				2CC8BD0A28C75331008C770A /* SystemLog.cpp in Sources */,
-				2CFABB29272E3ACB00939278 /* lunasvg.cpp in Sources */,
 				2C2AA2C925FF894D003F3EBC /* list_ports_osx.cc in Sources */,
 				2C834DA8248805D4006208B8 /* regversion.c in Sources */,
 				2CC8BD2128C75331008C770A /* DynamicAudioSource.cpp in Sources */,
@@ -14990,7 +14534,6 @@
 				2CEFB1D72AB8588C005EBD5F /* shape-description.cpp in Sources */,
 				2CC8BB6D28C7532F008C770A /* SivMD5.cpp in Sources */,
 				2CC8BD3F28C75331008C770A /* CXInput_Null.cpp in Sources */,
-				2C0A4D6F2566A855002A4B5E /* sw_ft_math.c in Sources */,
 				2CC8BD7B28C75331008C770A /* SivByte.cpp in Sources */,
 				2C636EA02657F7D300AF029F /* soloud_wavstream.cpp in Sources */,
 				2CC8BC7D28C75330008C770A /* ScriptInterpolation.cpp in Sources */,
@@ -15022,23 +14565,22 @@
 				2C2AA2CD25FF894D003F3EBC /* unix.cc in Sources */,
 				2C834D9E248805D4006208B8 /* utf8.c in Sources */,
 				2CC8BE4128C75333008C770A /* SivQRScanner.cpp in Sources */,
+				2C1824332C3117350029D770 /* plutovg-geometry.c in Sources */,
 				2CC8BDE328C75332008C770A /* SceneFactory.cpp in Sources */,
 				2C9566EE2645626000539B85 /* mz_strm_split.c in Sources */,
 				2CB4C6F729D030A100ADFD8C /* SivDriveInfo.cpp in Sources */,
+				2C1824342C3117350029D770 /* plutovg-blend.c in Sources */,
 				2C60AE93248158A500277281 /* winstring_non_windows.cpp in Sources */,
 				2C423246242B155E00A16BCA /* nsgl_context.m in Sources */,
 				2C60AE87248158A500277281 /* displays_x11.cpp in Sources */,
 				2CC8BE0828C75332008C770A /* SivCPUInfo.cpp in Sources */,
 				2CC8BCD928C75330008C770A /* ScriptMillisecClock.cpp in Sources */,
 				2C95662A264501B900539B85 /* gaussian_distribution.cc in Sources */,
-				2C13C9CC25BD29FC0054B968 /* lapi.c in Sources */,
 				2CC8BE3A28C75333008C770A /* SivInputGroup.cpp in Sources */,
-				2CFABB0E272E3ACB00939278 /* property.cpp in Sources */,
 				2C834DC0248805D4006208B8 /* reggnu.c in Sources */,
 				2C60AE89248158A500277281 /* displays_default_blank.cpp in Sources */,
 				2C2AA36426009C74003F3EBC /* b2_polygon_circle_contact.cpp in Sources */,
 				2CEFB6F62AB859A4005EBD5F /* SkGeometry.cpp in Sources */,
-				2CFABB0B272E3ACB00939278 /* maskelement.cpp in Sources */,
 				2CC8BB8628C7532F008C770A /* SivBox.cpp in Sources */,
 				2CC8BCAA28C75330008C770A /* ScriptTextureDesc.cpp in Sources */,
 				2CC8BC9C28C75330008C770A /* ScriptPrimeNumber.cpp in Sources */,
@@ -15061,7 +14603,6 @@
 				2CEFB1CD2AB8588C005EBD5F /* edge-segments.cpp in Sources */,
 				2CC8BE1428C75332008C770A /* CSoundFont.cpp in Sources */,
 				2CB18EB826B5A68700862C28 /* as_typeinfo.cpp in Sources */,
-				2CFABB06272E3ACB00939278 /* svgelement.cpp in Sources */,
 				2CB18EE826B5A68700862C28 /* as_callfunc_sh4.cpp in Sources */,
 				2CC8BE3128C75333008C770A /* SivParticleSystem2D.cpp in Sources */,
 				2CC8BD3928C75331008C770A /* SivFontAssetData.cpp in Sources */,
@@ -15082,7 +14623,6 @@
 				2C28E9462796816C0004E07D /* zstd_compress_superblock.c in Sources */,
 				2CC8BBA528C7532F008C770A /* CEmpty.cpp in Sources */,
 				2CB18EAB26B5A68700862C28 /* as_tokenizer.cpp in Sources */,
-				2C13C9BA25BD29FC0054B968 /* ltable.c in Sources */,
 				2C28E97A2796816D0004E07D /* pool.c in Sources */,
 				2CC8BE4528C75333008C770A /* SivClipboard.cpp in Sources */,
 				2CC8BD2F28C75331008C770A /* SivTCPClient.cpp in Sources */,
@@ -15096,7 +14636,6 @@
 				2CC8BB5428C7532F008C770A /* SivVector2D.cpp in Sources */,
 				2C834DA6248805D4006208B8 /* iso8859_6.c in Sources */,
 				2CB18EAE26B5A68700862C28 /* as_callfunc_arm64.cpp in Sources */,
-				2C13C9A425BD29FC0054B968 /* lstate.c in Sources */,
 				2C2AA36B26009C74003F3EBC /* b2_gear_joint.cpp in Sources */,
 				2CC8BC5E28C75330008C770A /* ScriptData.cpp in Sources */,
 				2C2AA35E26009C74003F3EBC /* b2_contact.cpp in Sources */,
@@ -15170,7 +14709,6 @@
 				2C47B6F724EAC8D9008D83BE /* GL4Vertex2DBatch.cpp in Sources */,
 				2CC8BB6628C7532F008C770A /* WAVEEncoder.cpp in Sources */,
 				2CC8BE0C28C75332008C770A /* SivDuration.cpp in Sources */,
-				2C13C9CD25BD29FC0054B968 /* lbaselib.c in Sources */,
 				2CC8BD0128C75331008C770A /* TextReaderDetail.cpp in Sources */,
 				2CEFB6CD2AB858DE005EBD5F /* SkMalloc.cpp in Sources */,
 				2CEFB6EA2AB858DE005EBD5F /* SkContainers.cpp in Sources */,
@@ -15193,17 +14731,21 @@
 				2C2AA39226009C74003F3EBC /* b2_math.cpp in Sources */,
 				2C794B5E25C4083400034D81 /* CTexture_Metal.cpp in Sources */,
 				2C13C8B425B8FA9D0054B968 /* RecastMeshDetail.cpp in Sources */,
+				2C1824722C3117410029D770 /* useelement.cpp in Sources */,
 				2CC8BC7328C75330008C770A /* ScriptCircle.cpp in Sources */,
 				2C834D9D248805D4006208B8 /* iso8859_2.c in Sources */,
 				2CB18ECA26B5A68700862C28 /* as_thread.cpp in Sources */,
 				2CC8BB9C28C7532F008C770A /* AsyncHTTPTaskDetail.cpp in Sources */,
+				2C1824892C3117410029D770 /* clippathelement.cpp in Sources */,
 				2CC8BC2C28C7532F008C770A /* SivUnicodeConverter.cpp in Sources */,
 				2C2AA36226009C74003F3EBC /* b2_world_callbacks.cpp in Sources */,
 				2CC8BC9E28C75330008C770A /* ScriptCopyOption.cpp in Sources */,
 				2C834DAF248805D4006208B8 /* utf16_le.c in Sources */,
 				2CEFB1C02AB8588C005EBD5F /* edge-coloring.cpp in Sources */,
+				2C18247A2C3117410029D770 /* markerelement.cpp in Sources */,
 				2C9566C82645626000539B85 /* mz_strm_zlib.c in Sources */,
 				2CEFB6E02AB858DE005EBD5F /* SkSpinlock.cpp in Sources */,
+				2C18242D2C3117350029D770 /* plutovg-ft-raster.c in Sources */,
 				2CB18EC726B5A68700862C28 /* as_compiler.cpp in Sources */,
 				2C39ECA92564030E0021DF34 /* GL4Renderer2DCommand.cpp in Sources */,
 				2CC8BE0128C75332008C770A /* SivNone.cpp in Sources */,
@@ -15226,17 +14768,14 @@
 				2C4AEF76262C4E8300D36CFC /* CTextToSpeech.mm in Sources */,
 				2C60AE86248158A500277281 /* kernel_info_non_windows.cpp in Sources */,
 				2C9566BF2645626000539B85 /* mz_strm_os_posix.c in Sources */,
-				2C13C9D225BD29FC0054B968 /* lparser.c in Sources */,
 				2CC8BC0A28C7532F008C770A /* SivMD5Value.cpp in Sources */,
 				2CC8BCD228C75330008C770A /* ScriptTimer.cpp in Sources */,
-				2C13C9B625BD29FC0054B968 /* lctype.c in Sources */,
 				2CC8BDFB28C75332008C770A /* SivViewFrustum.cpp in Sources */,
 				2CFB7DDB262B06E400169B97 /* SivDialog_macOS.mm in Sources */,
 				2CB18EA926B5A68700862C28 /* as_callfunc_mips.cpp in Sources */,
 				2CC8BB5E28C7532F008C770A /* SivPeriodic.cpp in Sources */,
 				2CEFB6B72AB858DE005EBD5F /* SkMemory_malloc.cpp in Sources */,
 				2CC8BE0628C75332008C770A /* SivToastNotification.cpp in Sources */,
-				2CFABB2A272E3ACB00939278 /* parser.cpp in Sources */,
 				2CC8BDFC28C75332008C770A /* SivGeometry3D.cpp in Sources */,
 				2C636EB92657F7D300AF029F /* sid.cpp in Sources */,
 				2CC8BB4C28C7532E008C770A /* SVGDetail.cpp in Sources */,
@@ -15260,7 +14799,6 @@
 				2CC8BCE228C75330008C770A /* ScriptLine.cpp in Sources */,
 				2CC8BE2528C75332008C770A /* SivRay.cpp in Sources */,
 				2C636E762657F7D300AF029F /* soloud_core_getters.cpp in Sources */,
-				2CFABB08272E3ACB00939278 /* defselement.cpp in Sources */,
 				2CC8BE1728C75332008C770A /* SivMemoryReader.cpp in Sources */,
 				2C636EA22657F7D300AF029F /* soloud_wav.cpp in Sources */,
 				2CC8BCA328C75330008C770A /* ScriptInput.cpp in Sources */,
@@ -15270,9 +14808,7 @@
 				2CC8BC6828C75330008C770A /* ScriptUtility.cpp in Sources */,
 				2CEFB7082AB859DB005EBD5F /* SkM44.cpp in Sources */,
 				2CC8BD7828C75331008C770A /* SivVideoReader.cpp in Sources */,
-				2C13C9B525BD29FC0054B968 /* lundump.c in Sources */,
 				2CC8BB9828C7532F008C770A /* SivLogger.cpp in Sources */,
-				2C13C9A325BD29FC0054B968 /* lopcodes.c in Sources */,
 				2CC8BE0D28C75332008C770A /* SivSpline2D.cpp in Sources */,
 				2CC8BC8328C75330008C770A /* ScriptCursorStyle.cpp in Sources */,
 				2C13C8ED25B95ABA0054B968 /* DirectoryWatcherDetail.cpp in Sources */,
@@ -15282,7 +14818,6 @@
 				2CFF9F6C24A47730000B5A17 /* MetalVertex2DBatch.mm in Sources */,
 				2CC8BC1428C7532F008C770A /* SivBase64.cpp in Sources */,
 				2C4397962536163000F6AECD /* CShader_GL4.cpp in Sources */,
-				2C0A4D632566A855002A4B5E /* sw_ft_stroker.c in Sources */,
 				2C6C658129C16F1A009298ED /* smtp-address-validator.cpp in Sources */,
 				2CC8BB6028C7532F008C770A /* OpusEncoder.cpp in Sources */,
 				2CC8BD1E28C75331008C770A /* CAudio.cpp in Sources */,
@@ -15294,14 +14829,12 @@
 				2C439F7D241DCEA9001154C2 /* fixed-dtoa.cc in Sources */,
 				2C4AEF872635CACB00D36CFC /* tinyxml2.cpp in Sources */,
 				2CC8BCCB28C75330008C770A /* ScriptDialog.cpp in Sources */,
-				2CFABB1D272E3ACB00939278 /* geometryelement.cpp in Sources */,
 				2CB18ECE26B5A68700862C28 /* as_scriptfunction.cpp in Sources */,
 				2CC8BCBE28C75330008C770A /* ScriptFloatRect.cpp in Sources */,
 				2CB7D4EE2556E247007EB42E /* CMouse.cpp in Sources */,
 				2CC8BBF828C7532F008C770A /* AnimatedGIFWriterDetail.cpp in Sources */,
 				2C28E97F2796816D0004E07D /* zstd_common.c in Sources */,
 				2C834DB5248805D4006208B8 /* regparse.c in Sources */,
-				2CFABB11272E3ACB00939278 /* useelement.cpp in Sources */,
 				2CC8BB9528C7532F008C770A /* SivRect.cpp in Sources */,
 				2CC8BB9028C7532F008C770A /* RegExpDetail.cpp in Sources */,
 				2C2AA2CF25FF894D003F3EBC /* serial.cc in Sources */,
@@ -15323,6 +14856,7 @@
 				2CC8BE2228C75332008C770A /* SivTriangle3D.cpp in Sources */,
 				2C60AE91248158A500277281 /* scope.cpp in Sources */,
 				2CC8BDF728C75332008C770A /* SivVideoTexture.cpp in Sources */,
+				2C1824812C3117410029D770 /* layoutcontext.cpp in Sources */,
 				2CC8BD5D28C75331008C770A /* CModel.cpp in Sources */,
 				2C47B48B24DD97F2008D83BE /* muParserTokenReader.cpp in Sources */,
 				2CC8BC3328C7532F008C770A /* SivSimpleHTTP.cpp in Sources */,
@@ -15345,13 +14879,14 @@
 				2CC8BE3E28C75333008C770A /* SivConsole.cpp in Sources */,
 				2CC8BCE628C75330008C770A /* ImagePainting.cpp in Sources */,
 				2C834D90248805D4006208B8 /* iso8859_1.c in Sources */,
+				2C1824372C3117350029D770 /* plutovg.c in Sources */,
 				2CF21D1A249FAA8F00C864C9 /* Renderer2DFactory.mm in Sources */,
 				2C834D8F248805D4006208B8 /* utf32_le.c in Sources */,
 				2CC8BCA828C75330008C770A /* ScriptImage.cpp in Sources */,
 				2CC8BB8C28C7532F008C770A /* SivBigInt.cpp in Sources */,
 				2CC8BCF328C75331008C770A /* HTMLWriterDetail.cpp in Sources */,
+				2C1824672C3117410029D770 /* svgelement.cpp in Sources */,
 				2CB18EBC26B5A68700862C28 /* as_globalproperty.cpp in Sources */,
-				2CFABB1A272E3ACB00939278 /* paintelement.cpp in Sources */,
 				2C39ECB5256406FA0021DF34 /* MetalRenderer2DCommand.cpp in Sources */,
 				2C28E9612796816C0004E07D /* zdict.c in Sources */,
 				2CB18EBD26B5A68700862C28 /* as_callfunc_xenon.cpp in Sources */,
@@ -15374,7 +14909,6 @@
 				2C28E95B2796816C0004E07D /* fse_compress.c in Sources */,
 				2C28E9602796816C0004E07D /* fastcover.c in Sources */,
 				2CEFB67E2AB858DD005EBD5F /* SkPathOpsAsWinding.cpp in Sources */,
-				2C13C9AB25BD29FC0054B968 /* lvm.c in Sources */,
 				2CC8BCF628C75331008C770A /* MouseFactory.cpp in Sources */,
 				2C60AE8F248158A500277281 /* amounts_windows.cpp in Sources */,
 				2CC8BC8F28C75330008C770A /* ScriptPolygon.cpp in Sources */,
@@ -15404,12 +14938,14 @@
 				2CEFB6B82AB858DE005EBD5F /* SkDebug_stdio.cpp in Sources */,
 				2CC8BCEE28C75331008C770A /* Vertex2DBuilder.cpp in Sources */,
 				2CC8BE3228C75333008C770A /* KeyboardFactory.cpp in Sources */,
+				2C1824762C3117410029D770 /* gelement.cpp in Sources */,
 				2CC8BC7028C75330008C770A /* ScriptVideoTexture.cpp in Sources */,
 				2C834D97248805D4006208B8 /* unicode_fold3_key.c in Sources */,
 				2CC8BD6028C75331008C770A /* SVGDecoder.cpp in Sources */,
 				2CC8BBB528C7532F008C770A /* SivRoundRect.cpp in Sources */,
 				2CC8BBB328C7532F008C770A /* SivAsset.cpp in Sources */,
 				2C439F79241DCEA9001154C2 /* bignum.cc in Sources */,
+				2C1824362C3117350029D770 /* plutovg-ft-math.c in Sources */,
 				2CC8BDD528C75332008C770A /* SivMat4x4.cpp in Sources */,
 				2CC8BE1B28C75332008C770A /* SivImageDecoder.cpp in Sources */,
 				2C28E9482796816C0004E07D /* zstdmt_compress.c in Sources */,
@@ -15433,10 +14969,10 @@
 				2CC8BCD528C75330008C770A /* ScriptTextInputMode.cpp in Sources */,
 				2C7A779C2B41095C00E40A53 /* OpenAICommon.cpp in Sources */,
 				2CC8BB7828C7532F008C770A /* SivParseBool.cpp in Sources */,
-				2CFABB22272E3ACB00939278 /* element.cpp in Sources */,
 				2CC8BCD628C75330008C770A /* ScriptFloat4.cpp in Sources */,
 				2CEFB7042AB859DB005EBD5F /* SkMatrix.cpp in Sources */,
 				2CC8BC8D28C75330008C770A /* ScriptTriangle.cpp in Sources */,
+				2C1824682C3117410029D770 /* symbolelement.cpp in Sources */,
 				2CC8BD3328C75331008C770A /* SivMat3x3.cpp in Sources */,
 				2CEFB68D2AB858DD005EBD5F /* SkDCubicLineIntersection.cpp in Sources */,
 				2CC8BE1528C75332008C770A /* SivSoundFont.cpp in Sources */,
@@ -15466,20 +15002,17 @@
 				2CEFB6B32AB858DE005EBD5F /* SkOpBuilder.cpp in Sources */,
 				2C9566D32645626000539B85 /* mz_crypt_apple.c in Sources */,
 				2C834DC1248805D4006208B8 /* iso8859_14.c in Sources */,
-				2CFABB15272E3ACB00939278 /* gelement.cpp in Sources */,
 				2C834D9F248805D4006208B8 /* iso8859_8.c in Sources */,
 				2CC8BB7728C7532F008C770A /* SivTOMLReader.cpp in Sources */,
 				2C65277D26561B7D003427EB /* RtAudio.cpp in Sources */,
 				2CC8BB5528C7532F008C770A /* SivAudioAsset.cpp in Sources */,
-				2C794B6625C4FD0400034D81 /* plutovg-dash.c in Sources */,
 				2CC8BD6A28C75331008C770A /* JPEGEncoder.cpp in Sources */,
 				2CC8BC6F28C75330008C770A /* ScriptVec2.cpp in Sources */,
 				2CE762A929326ECF00E410FF /* OscReceivedElements.cpp in Sources */,
 				2CC8BE2B28C75332008C770A /* CAudioEncoder.cpp in Sources */,
 				2CC8BD1128C75331008C770A /* CUserAction.cpp in Sources */,
-				2C13C9A625BD29FC0054B968 /* lobject.c in Sources */,
 				2CC8BCFB28C75331008C770A /* SivImageROI.cpp in Sources */,
-				2CFABB21272E3ACB00939278 /* styleelement.cpp in Sources */,
+				2C1824822C3117410029D770 /* styleelement.cpp in Sources */,
 				2CC8BCA928C75330008C770A /* ScriptFont.cpp in Sources */,
 				2CC8BD4A28C75331008C770A /* ZIPReaderDetail.cpp in Sources */,
 				2CC8BC3A28C75330008C770A /* CRenderer3D_Null.cpp in Sources */,
@@ -15494,10 +15027,8 @@
 				2CC8BC6628C75330008C770A /* ScriptMicrosecClock.cpp in Sources */,
 				2CC8BD7A28C75331008C770A /* VideoReaderDetail.cpp in Sources */,
 				2CC8BCAB28C75330008C770A /* ScriptScene.cpp in Sources */,
-				2C13C9AA25BD29FC0054B968 /* loadlib.c in Sources */,
 				2C2AA37026009C74003F3EBC /* b2_world.cpp in Sources */,
 				2CC8BBAD28C7532F008C770A /* AssetFactory.cpp in Sources */,
-				2C13C9C325BD29FC0054B968 /* ldblib.c in Sources */,
 				2C60AE7C248158A500277281 /* quantities_cache_non_windows_non_darwin.cpp in Sources */,
 				2CC8BDDC28C75332008C770A /* SivIcon.cpp in Sources */,
 				2CEFB68B2AB858DD005EBD5F /* SkPathOpsLine.cpp in Sources */,
@@ -15513,18 +15044,16 @@
 				2CC8BC7928C75330008C770A /* ScriptPoint.cpp in Sources */,
 				2CC8BBF928C7532F008C770A /* SivAnimatedGIFWriter.cpp in Sources */,
 				2CC8BC5728C75330008C770A /* scriptgrid.cpp in Sources */,
+				2C1824322C3117350029D770 /* plutovg-ft-stroker.c in Sources */,
 				2CC8BC3828C75330008C770A /* SivFileSystem.cpp in Sources */,
-				2C13C9B025BD29FC0054B968 /* linit.c in Sources */,
 				2CB18EC526B5A68700862C28 /* as_bytecode.cpp in Sources */,
 				2CC8BD3228C75331008C770A /* SivScopedViewport2D.cpp in Sources */,
 				2C2AA36C26009C74003F3EBC /* b2_friction_joint.cpp in Sources */,
 				2CC8BCE028C75330008C770A /* ScriptTriangleIndex.cpp in Sources */,
-				2C13C9AD25BD29FC0054B968 /* lstrlib.c in Sources */,
 				2CC8BDBF28C75332008C770A /* GlyphCacheCommon.cpp in Sources */,
 				2CC8BE2728C75332008C770A /* SivPutText.cpp in Sources */,
 				2CC8BBF228C7532F008C770A /* SivBinaryWriter.cpp in Sources */,
 				2CC8BD8128C75331008C770A /* SivHTTPResponse.cpp in Sources */,
-				2C0A4D652566A855002A4B5E /* plutovg-paint.c in Sources */,
 				2CC8BC2B28C7532F008C770A /* PolygonDetail.cpp in Sources */,
 				2C636E682657F7D300AF029F /* soloud_core_voicegroup.cpp in Sources */,
 				2C13C6FC25B458920054B968 /* discrete_distribution.cc in Sources */,
@@ -15541,7 +15070,6 @@
 				2C636EBC2657F7D300AF029F /* soloud_noise.cpp in Sources */,
 				2C28E9522796816C0004E07D /* zstd_compress.c in Sources */,
 				2CC8BD9028C75332008C770A /* FFTFactory.cpp in Sources */,
-				2C13C9C825BD29FC0054B968 /* lcorolib.c in Sources */,
 				2CEFB1DD2AB8588C005EBD5F /* save-tiff.cpp in Sources */,
 				2C2AA3A726009C74003F3EBC /* b2_dynamic_tree.cpp in Sources */,
 				2C5CD8CB26761A6A004E290F /* PentabletFactory.cpp in Sources */,
@@ -15573,7 +15101,6 @@
 				2CC8BCDD28C75330008C770A /* ScriptEasing.cpp in Sources */,
 				2C28E9572796816C0004E07D /* zstd_compress_literals.c in Sources */,
 				2C834DA0248805D4006208B8 /* regcomp.c in Sources */,
-				2C13C9C525BD29FC0054B968 /* lmem.c in Sources */,
 				2CEFB1D02AB8588C005EBD5F /* render-sdf.cpp in Sources */,
 				2C834DA2248805D4006208B8 /* koi8_r.c in Sources */,
 				2CC8BC0D28C7532F008C770A /* CNetwork.cpp in Sources */,
@@ -15595,7 +15122,6 @@
 				2CB18E9B26B5A68700862C28 /* as_objecttype.cpp in Sources */,
 				2C60AE8D248158A500277281 /* os_info_darwin.cpp in Sources */,
 				2CC8BD7428C75331008C770A /* SivRectEmitter2D.cpp in Sources */,
-				2C0A4D6A2566A855002A4B5E /* plutovg-blend.c in Sources */,
 				2C834DC3248805D4006208B8 /* iso8859_4.c in Sources */,
 				2CC8BC4D28C75330008C770A /* PrintFactory.cpp in Sources */,
 				2C834DB4248805D4006208B8 /* iso8859_7.c in Sources */,
@@ -15609,7 +15135,6 @@
 				2CC8BD9228C75332008C770A /* CFFT.cpp in Sources */,
 				2CC8BD0628C75331008C770A /* SystemMisc.cpp in Sources */,
 				2CC8BC1728C7532F008C770A /* SivStringView.cpp in Sources */,
-				2CFABB2B272E3ACB00939278 /* graphicselement.cpp in Sources */,
 				2C60AE81248158A500277281 /* vendor_id.cpp in Sources */,
 				2CC8BD1A28C75331008C770A /* SivVector4D.cpp in Sources */,
 				2CC8BE1328C75332008C770A /* SoundFontDetail.cpp in Sources */,
@@ -15620,14 +15145,12 @@
 				2C636D8C2657A0BF00AF029F /* pffft.c in Sources */,
 				2C68509024B768A800B98A7F /* CConsole.cpp in Sources */,
 				2CC8BDD928C75332008C770A /* ImageEncoderFactory.cpp in Sources */,
-				2CFABB19272E3ACB00939278 /* markerelement.cpp in Sources */,
 				2CC8BC3728C75330008C770A /* SivDemangle.cpp in Sources */,
 				2CC8BCFA28C75331008C770A /* SivDialog.cpp in Sources */,
 				2CC8BCD828C75330008C770A /* ScriptSpline2D.cpp in Sources */,
 				2CC8BBC928C7532F008C770A /* P2MouseJoint.cpp in Sources */,
 				2CC8BE2E28C75332008C770A /* SivEngineOptions.cpp in Sources */,
 				2C834DB2248805D4006208B8 /* iso8859_9.c in Sources */,
-				2C13C9A825BD29FC0054B968 /* lmathlib.c in Sources */,
 				2C13C8CA25B8FA9D0054B968 /* RecastAssert.cpp in Sources */,
 				2CC8BD0D28C75331008C770A /* SivMat3x2.cpp in Sources */,
 				2C60AE72248158A500277281 /* frequency_windows.cpp in Sources */,
@@ -15635,7 +15158,6 @@
 				2CC8BE4628C75333008C770A /* SivInt128.cpp in Sources */,
 				2CC8BC5B28C75330008C770A /* scriptstdstring.cpp in Sources */,
 				2C60AE88248158A500277281 /* displays_darwin.cpp in Sources */,
-				2C13C9C425BD29FC0054B968 /* lutf8lib.c in Sources */,
 				2C4397942536163000F6AECD /* GL4VertexShader.cpp in Sources */,
 				2CC8BD7228C75331008C770A /* SivScopedRenderStates3D.cpp in Sources */,
 				2CC8BD4B28C75331008C770A /* SivZIPReader.cpp in Sources */,
@@ -15690,7 +15212,6 @@
 				2C4CBE592437100100F8B7A6 /* glew.c in Sources */,
 				2CC8BD5628C75331008C770A /* SivCompression.cpp in Sources */,
 				2CB18ED426B5A68700862C28 /* as_datatype.cpp in Sources */,
-				2C13C99C25BD29FC0054B968 /* lauxlib.c in Sources */,
 				2C631E9A268704B300166A8E /* MeshFactory.cpp in Sources */,
 				2CC8BD4228C75331008C770A /* ManagedScriptDetail.cpp in Sources */,
 				2C2AA37126009C74003F3EBC /* b2_island.cpp in Sources */,
@@ -15700,8 +15221,9 @@
 				2CC8BC3428C7532F008C770A /* SivRDTSCClock.cpp in Sources */,
 				2CC8BB9E28C7532F008C770A /* SivMicrosecClock.cpp in Sources */,
 				2CC8BBC728C7532F008C770A /* P2Quad.cpp in Sources */,
+				2C1824832C3117410029D770 /* element.cpp in Sources */,
 				2C636E782657F7D300AF029F /* soloud_misc.cpp in Sources */,
-				2C13C9AE25BD29FC0054B968 /* lua.c in Sources */,
+				2C1824392C3117350029D770 /* plutovg-rle.c in Sources */,
 				2C3464092A7B81EB0083F8B7 /* Troubleshooting.cpp in Sources */,
 				2C60AE83248158A500277281 /* memory_non_windows_non_darwin.cpp in Sources */,
 				2C834DA5248805D4006208B8 /* regsyntax.c in Sources */,
@@ -15722,7 +15244,7 @@
 				2C636EB72657F7D300AF029F /* ted.cpp in Sources */,
 				2CC8BC6228C75330008C770A /* ScriptTime.cpp in Sources */,
 				2CC8BC7628C75330008C770A /* ScriptDateTime.cpp in Sources */,
-				2C13C9CF25BD29FC0054B968 /* ldebug.c in Sources */,
+				2C18246F2C3117410029D770 /* property.cpp in Sources */,
 				2C834DA3248805D4006208B8 /* regtrav.c in Sources */,
 				2CEFB1C22AB8588C005EBD5F /* SignedDistance.cpp in Sources */,
 				2C6C781D2688959700B3C44A /* GL4Renderer3DCommand.cpp in Sources */,
@@ -16029,7 +15551,7 @@
 					../Siv3D/src/ThirdParty/freetype,
 					../Siv3D/src/ThirdParty/skia,
 					"../Siv3D/src/ThirdParty-prebuilt",
-					../Dependencies/boost_1_74_0,
+					../Dependencies/boost_1_83_0,
 				);
 				MACOSX_DEPLOYMENT_TARGET = 10.14;
 				MTL_ENABLE_DEBUG_INFO = YES;
@@ -16106,7 +15628,7 @@
 					../Siv3D/src/ThirdParty/freetype,
 					../Siv3D/src/ThirdParty/skia,
 					"../Siv3D/src/ThirdParty-prebuilt",
-					../Dependencies/boost_1_74_0,
+					../Dependencies/boost_1_83_0,
 				);
 				MACOSX_DEPLOYMENT_TARGET = 10.14;
 				MTL_ENABLE_DEBUG_INFO = NO;

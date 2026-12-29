@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -22,7 +22,7 @@ namespace s3d
 	namespace System
 	{
 		/// @brief 描画や入力情報など、フレームを更新します。
-		/// @remarkアプリケーション終了トリガーが発生するか、内部で回復不能なエラーが発生した場合に false を返します。この関数が false を返したらプログラムを終了させるべきです。
+		/// @remark アプリケーション終了トリガーが発生するか、内部で回復不能なエラーが発生した場合に false を返します。この関数が false を返したらプログラムを終了させるべきです。
 		/// @return プログラムの続行の可否
 		bool Update();
 
@@ -42,7 +42,7 @@ namespace s3d
 		uint32 GetTerminationTriggers() noexcept;
 
 		/// @brief 前回のフレームで発生したユーザアクションを返します。
-		/// @remarkフラグには `UserAction` の値の組み合わせが使われています。
+		/// @remark フラグには `UserAction` の値の組み合わせが使われています。
 		/// @return 前のフレームで発生したユーザアクションのフラグの組み合わせ
 		[[nodiscard]]
 		uint32 GetUserActions() noexcept;
@@ -104,6 +104,16 @@ namespace s3d
 		/// @param fileName ファイル名 | File name
 		/// @return テキストエディタの起動に成功した場合 true, それ以外の場合は false | Returns true if the text editor was launched successfully, otherwise false.
 		bool LaunchFileWithTextEditor(FilePathView fileName);
+
+		/// @brief プログラムが Visual Studio で実行されているかを返します。 | Returns whether the program is running in Visual Studio.
+		/// @return プログラムが Visual Studio で実行されている場合 true, それ以外の場合は false | Returns true if the program is running in Visual Studio, false otherwise
+		[[nodiscard]]
+		bool IsRunningInVisualStudio();
+
+		/// @brief プログラムが Xcode で実行されているかを返します。 | Returns whether the program is running in Xcode.
+		/// @return プログラムが Xcode で実行されている場合 true, それ以外の場合は false | Returns true if the program is running in Xcode, false otherwise
+		[[nodiscard]]
+		bool IsRunningInXcode();
 	}
 
 # if SIV3D_PLATFORM(WEB)

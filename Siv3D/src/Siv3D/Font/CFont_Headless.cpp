@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -286,6 +286,14 @@ namespace s3d
 		return glyph;
 	}
 
+	Glyph CFont_Headless::getGlyphByGlyphIndex(const Font::IDType handleID, const GlyphIndex glyphIndex)
+	{
+		const auto& font = m_fonts[handleID];
+		Glyph glyph{ font->getGlyphInfoByGlyphIndex(glyphIndex) };
+		glyph.codePoint = 0; // 逆引きは不可能（1 つのグリフが複数のコードポイントを持つ場合があるため）
+		return glyph;
+	}
+
 	Array<Glyph> CFont_Headless::getGlyphs(const Font::IDType handleID, const StringView s, const Ligature ligature)
 	{
 		const auto& font = m_fonts[handleID];
@@ -332,6 +340,12 @@ namespace s3d
 		{
 			return m_fonts[handleID]->getGlyphCache().region(*font, s, clusters, false, pos, fontSize, lineHeightScale);
 		}
+	}
+
+	bool CFont_Headless::fits(const Font::IDType, const StringView, const Array<GlyphCluster>&, const RectF&, const double, const double)
+	{
+		// [Siv3D ToDo]
+		return false;
 	}
 
 	bool CFont_Headless::draw(const Font::IDType, const StringView, const Array<GlyphCluster>&, const RectF&, const double, const TextStyle&, const ColorF&, const double)

@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -324,6 +324,12 @@ namespace s3d
 		/// @brief 自身を正規化（大きさを 1 に）します。
 		/// @return *this
 		Vector3D& normalize() noexcept;
+
+		/// @brief 正規化した（大きさを 1 にした）ベクトルを返します。ゼロベクトルの場合は valueIfZero を返します。
+		/// @param valueIfZero ゼロベクトルの場合に返すベクトル
+		/// @return 正規化した（大きさを 1 にした）ベクトル、または valueIfZero
+		[[nodiscard]]
+		Vector3D normalized_or(Vector3D valueIfZero) const noexcept;
 
 		[[nodiscard]]
 		constexpr Vector3D getMidpoint(Vector3D other) const noexcept;

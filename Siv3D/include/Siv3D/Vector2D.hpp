@@ -2,8 +2,8 @@
 //
 //	This file is part of the Siv3D Engine.
 //
-//	Copyright (c) 2008-2023 Ryo Suzuki
-//	Copyright (c) 2016-2023 OpenSiv3D Project
+//	Copyright (c) 2008-2025 Ryo Suzuki
+//	Copyright (c) 2016-2025 OpenSiv3D Project
 //
 //	Licensed under the MIT License.
 //
@@ -132,15 +132,15 @@ namespace s3d
 		[[nodiscard]]
 		constexpr bool epsilonEquals(Vector2D other, value_type epsilon) const noexcept;
 
-		/// @brief 指定した別のベクトルとのなす角が 180 ° 未満であるかを返します。
+		/// @brief 指定した別のベクトルとのなす角が 90° 未満であるかを返します。
 		/// @param other 別のベクトル
-		/// @return 別のベクトルとのなす角が 180 ° 未満である場合 true, それ以外の場合は false
+		/// @return 別のベクトルとのなす角が 90° 未満である場合 true, それ以外の場合は false
 		[[nodiscard]]
 		constexpr bool hasSameDirection(Vector2D other) const noexcept;
 
-		/// @brief 指定した別のベクトルとのなす角が 180 ° より大きいかを返します。
+		/// @brief 指定した別のベクトルとのなす角が 90° より大きいかを返します。
 		/// @param other 別のベクトル
-		/// @return 別のベクトルとのなす角が 180 ° より大きい場合 true, それ以外の場合は false
+		/// @return 別のベクトルとのなす角が 90° より大きい場合 true, それ以外の場合は false
 		[[nodiscard]]
 		constexpr bool hasOppositeDirection(Vector2D other) const noexcept;
 
@@ -321,6 +321,12 @@ namespace s3d
 		/// @brief 自身を正規化（大きさを 1 に）します。
 		/// @return *this
 		Vector2D& normalize() noexcept;
+
+		/// @brief 正規化した（大きさを 1 にした）ベクトルを返します。ゼロベクトルの場合は valueIfZero を返します。
+		/// @param valueIfZero ゼロベクトルの場合に返すベクトル
+		/// @return 正規化した（大きさを 1 にした）ベクトル、または valueIfZero
+		[[nodiscard]]
+		Vector2D normalized_or(Vector2D valueIfZero) const noexcept;
 
 		[[nodiscard]]
 		Vector2D rotated(value_type angle) const noexcept;
